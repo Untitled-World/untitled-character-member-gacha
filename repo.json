@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "name": "untitled-character-member-gacha",
+  "kind": "member_gacha",
+  "mode": "child",
+  "childManaged": false,
+  "keyType": "bundle-name",
+  "urlTemplate": "https://untitled-world.github.io/untitled-character-member-gacha/{path}",
+  "deliveryBaseUrl": "https://untitled-world.github.io/untitled-character-member-gacha/",
+  "status": "ready"
+}
