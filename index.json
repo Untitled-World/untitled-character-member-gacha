@@ -3,13 +3,13 @@
   "name": "untitled-character-member-gacha",
   "kind": "member_gacha",
   "assetVersion": "7.1.0.95",
-  "updatedAt": "2026-11-28T15:48:37.688789+00:00",
+  "updatedAt": "2026-12-07T14:06:08.432533+00:00",
   "bundleCount": 377,
   "fileCount": 755,
   "totalBytes": 485328938,
   "files": [
     {
-      "path": "res001_no002/normal.png",
+      "path": "res001_no002/normal-2.png",
       "bundleName": "character/member_gacha/res001_no002",
       "sha256": "31ad3b3d3ca175c5f8496752dc2f6b52eae51fa2b164d2cb23e04dbcc2fa0515",
       "size": 594899,
@@ -17,7 +17,7 @@
       "height": 994
     },
     {
-      "path": "res001_no002/normal-2.png",
+      "path": "res001_no002/normal.png",
       "bundleName": "character/member_gacha/res001_no002",
       "sha256": "c5f03a441df0046e7281e6d5a2cfcc58be8eb2b48cb4391cfbbb1ccb6505d305",
       "size": 679232,
@@ -25,7 +25,7 @@
       "height": 1171
     },
     {
-      "path": "res001_no005/normal.png",
+      "path": "res001_no005/normal-2.png",
       "bundleName": "character/member_gacha/res001_no005",
       "sha256": "a8b898d3ed19b8867ffdf5d8420f1564adf46500a1c3d94d8fa7ee818097aa03",
       "size": 635480,
@@ -33,7 +33,7 @@
       "height": 994
     },
     {
-      "path": "res001_no005/normal-2.png",
+      "path": "res001_no005/normal.png",
       "bundleName": "character/member_gacha/res001_no005",
       "sha256": "47326805fc23b21dbd566a4a2d86f2464775db620658d9c8bdc3e5c650c08df6",
       "size": 745310,
@@ -57,7 +57,7 @@
       "height": 1144
     },
     {
-      "path": "res001_no016/normal.png",
+      "path": "res001_no016/normal-2.png",
       "bundleName": "character/member_gacha/res001_no016",
       "sha256": "aa382e55d30bd72904ded2b45e273d2dad30b5a9ca02d088ec78f133a2739b2d",
       "size": 617879,
@@ -65,7 +65,7 @@
       "height": 1002
     },
     {
-      "path": "res001_no016/normal-2.png",
+      "path": "res001_no016/normal.png",
       "bundleName": "character/member_gacha/res001_no016",
       "sha256": "41549ae282986494cbe3e3aad1ca26409b6053ac11f7fe80ec9578ee3eb10415",
       "size": 726880,
@@ -73,7 +73,7 @@
       "height": 1171
     },
     {
-      "path": "res001_no018/normal.png",
+      "path": "res001_no018/normal-2.png",
       "bundleName": "character/member_gacha/res001_no018",
       "sha256": "91d7b92b8b2f3055251d4403e57c2ba77b2f81bf47ed1a5b38da7c2cd7377f96",
       "size": 663309,
@@ -81,7 +81,7 @@
       "height": 983
     },
     {
-      "path": "res001_no018/normal-2.png",
+      "path": "res001_no018/normal.png",
       "bundleName": "character/member_gacha/res001_no018",
       "sha256": "14ff16d6893aa7e76d4525565cf86a8d7663a49801ef6c9eb954e70efc62ad65",
       "size": 738292,
@@ -89,7 +89,7 @@
       "height": 1171
     },
     {
-      "path": "res001_no021/normal.png",
+      "path": "res001_no021/normal-2.png",
       "bundleName": "character/member_gacha/res001_no021",
       "sha256": "1cc0886be410597368c9e94efd6dac7d68d9892f253a2f0283acf82ab4c5e267",
       "size": 453145,
@@ -97,7 +97,7 @@
       "height": 983
     },
     {
-      "path": "res001_no021/normal-2.png",
+      "path": "res001_no021/normal.png",
       "bundleName": "character/member_gacha/res001_no021",
       "sha256": "672358cb9cc3f67998772b3d9a01fb516f3a578fa216c2beef5e66e7ecf0cc9b",
       "size": 540261,
@@ -153,7 +153,7 @@
       "height": 1013
     },
     {
-      "path": "res001_no039/normal.png",
+      "path": "res001_no039/normal-2.png",
       "bundleName": "character/member_gacha/res001_no039",
       "sha256": "f7041d4e00a6e9b9071b91bc2784acf3f03163b0c6a5926709be155026ce26d4",
       "size": 518515,
@@ -161,7 +161,7 @@
       "height": 1029
     },
     {
-      "path": "res001_no039/normal-2.png",
+      "path": "res001_no039/normal.png",
       "bundleName": "character/member_gacha/res001_no039",
       "sha256": "a612696b1b45ab812e212bcc6c5b1cd4645048e80c8f102617571917bcc56bdc",
       "size": 600922,
@@ -185,7 +185,7 @@
       "height": 999
     },
     {
-      "path": "res001_no048/normal.png",
+      "path": "res001_no048/normal-2.png",
       "bundleName": "character/member_gacha/res001_no048",
       "sha256": "087db02a657050df364c6ac7d3f22eccc2cc6a67dfd26194a3fae8d50c771656",
       "size": 514502,
@@ -193,7 +193,7 @@
       "height": 1000
     },
     {
-      "path": "res001_no048/normal-2.png",
+      "path": "res001_no048/normal.png",
       "bundleName": "character/member_gacha/res001_no048",
       "sha256": "87e1364ec1c62276a96a72d6b7e8029ea8df2f833fc50f8ebffdbfcfa08a4985",
       "size": 559093,
@@ -201,7 +201,7 @@
       "height": 1170
     },
     {
-      "path": "res001_no051/normal.png",
+      "path": "res001_no051/normal-2.png",
       "bundleName": "character/member_gacha/res001_no051",
       "sha256": "75b88f10a9ff55be8e39c663350f223ef164fe2e75a586b70ae7b4aabea5053c",
       "size": 576511,
@@ -209,7 +209,7 @@
       "height": 1020
     },
     {
-      "path": "res001_no051/normal-2.png",
+      "path": "res001_no051/normal.png",
       "bundleName": "character/member_gacha/res001_no051",
       "sha256": "b375206c619645b7ebc6b906fd9010b0386a828ad98eeebd1a5d0941c22f4630",
       "size": 615405,
@@ -217,7 +217,7 @@
       "height": 1170
     },
     {
-      "path": "res002_no002/normal.png",
+      "path": "res002_no002/normal-2.png",
       "bundleName": "character/member_gacha/res002_no002",
       "sha256": "18a57b4228504ea9f3b7cb0cb84aa182f9b451a496caf1578ea7f77fa64c3987",
       "size": 637775,
@@ -225,7 +225,7 @@
       "height": 970
     },
     {
-      "path": "res002_no002/normal-2.png",
+      "path": "res002_no002/normal.png",
       "bundleName": "character/member_gacha/res002_no002",
       "sha256": "70f0132a645d77403758e7177975636b389bc122ed35dfd3050a50762f380f1d",
       "size": 721149,
@@ -233,7 +233,7 @@
       "height": 1171
     },
     {
-      "path": "res002_no006/normal.png",
+      "path": "res002_no006/normal-2.png",
       "bundleName": "character/member_gacha/res002_no006",
       "sha256": "8224658a0977ad9ccc04ffff3470ae231a621f002040f3e3d8bd20820adde5b4",
       "size": 835711,
@@ -241,7 +241,7 @@
       "height": 1117
     },
     {
-      "path": "res002_no006/normal-2.png",
+      "path": "res002_no006/normal.png",
       "bundleName": "character/member_gacha/res002_no006",
       "sha256": "1c307d9679ef8f4ab93102ac882b3351090440d1b8672bb818ccdf1f21193f2d",
       "size": 951515,
@@ -281,7 +281,7 @@
       "height": 979
     },
     {
-      "path": "res002_no023/normal.png",
+      "path": "res002_no023/normal-2.png",
       "bundleName": "character/member_gacha/res002_no023",
       "sha256": "6e4b9909e82373e621d4836ca6ceb5d8ddef113f0d894d0dbaaaccf0aed88840",
       "size": 753131,
@@ -289,7 +289,7 @@
       "height": 1032
     },
     {
-      "path": "res002_no023/normal-2.png",
+      "path": "res002_no023/normal.png",
       "bundleName": "character/member_gacha/res002_no023",
       "sha256": "8765ec101252494e07c5f69ade567495d28c28ad464e0ebd8d82c89c3c3360fc",
       "size": 873221,
@@ -329,7 +329,7 @@
       "height": 984
     },
     {
-      "path": "res002_no030/normal.png",
+      "path": "res002_no030/normal-2.png",
       "bundleName": "character/member_gacha/res002_no030",
       "sha256": "1b3aaafaf321bbf11d55f5283cf4f6ad8516903c078ad95650650552968b07db",
       "size": 629999,
@@ -337,7 +337,7 @@
       "height": 1034
     },
     {
-      "path": "res002_no030/normal-2.png",
+      "path": "res002_no030/normal.png",
       "bundleName": "character/member_gacha/res002_no030",
       "sha256": "dec23f9d4c03a74a19e941ecaa801d59954bf4583b8ad96b885c633197c5d6e7",
       "size": 714907,
@@ -361,7 +361,7 @@
       "height": 1021
     },
     {
-      "path": "res002_no033/normal.png",
+      "path": "res002_no033/normal-2.png",
       "bundleName": "character/member_gacha/res002_no033",
       "sha256": "5f59b9940c16b2c899aef7e0e569947c81200d991f3e6a7ed1055f88736620b5",
       "size": 702807,
@@ -369,7 +369,7 @@
       "height": 966
     },
     {
-      "path": "res002_no033/normal-2.png",
+      "path": "res002_no033/normal.png",
       "bundleName": "character/member_gacha/res002_no033",
       "sha256": "3ef1c783533e565ef90d26d5fa2d24b1ceb758cec8af6e02bd9365d3c12d0779",
       "size": 813394,
@@ -377,7 +377,7 @@
       "height": 1170
     },
     {
-      "path": "res002_no034/normal.png",
+      "path": "res002_no034/normal-2.png",
       "bundleName": "character/member_gacha/res002_no034",
       "sha256": "bf50740e78b1c699e8854d71d15c60a0a39c3dfe9518c448e9a0446c02573ea4",
       "size": 649901,
@@ -385,7 +385,7 @@
       "height": 1045
     },
     {
-      "path": "res002_no034/normal-2.png",
+      "path": "res002_no034/normal.png",
       "bundleName": "character/member_gacha/res002_no034",
       "sha256": "bf19b9b71b5b05516f879f37319cf9f24a97eb12fe0329cee7ca905a1fc8ee16",
       "size": 736700,
@@ -393,7 +393,7 @@
       "height": 1170
     },
     {
-      "path": "res002_no039/normal.png",
+      "path": "res002_no039/normal-2.png",
       "bundleName": "character/member_gacha/res002_no039",
       "sha256": "b04ad8a0bffbdf66be2d58a5c2c3381e48c43723676c1392c730fbc2770b1329",
       "size": 836207,
@@ -401,7 +401,7 @@
       "height": 1061
     },
     {
-      "path": "res002_no039/normal-2.png",
+      "path": "res002_no039/normal.png",
       "bundleName": "character/member_gacha/res002_no039",
       "sha256": "3c15f81f43216adb7e41bcd2613566dd02725949b3a514fb0c483994a93520e1",
       "size": 927004,
@@ -441,7 +441,7 @@
       "height": 1128
     },
     {
-      "path": "res003_no002/normal.png",
+      "path": "res003_no002/normal-2.png",
       "bundleName": "character/member_gacha/res003_no002",
       "sha256": "468d1a35bd51caeebd73a79b67f741e60be6eaaa2a4e95516994037831905ddf",
       "size": 425010,
@@ -449,7 +449,7 @@
       "height": 973
     },
     {
-      "path": "res003_no002/normal-2.png",
+      "path": "res003_no002/normal.png",
       "bundleName": "character/member_gacha/res003_no002",
       "sha256": "ce73086e1995656bd4329247cb35d1d5fccb225b87e4e62ad366423c02601f27",
       "size": 503684,
@@ -457,7 +457,7 @@
       "height": 1171
     },
     {
-      "path": "res003_no008/normal.png",
+      "path": "res003_no008/normal-2.png",
       "bundleName": "character/member_gacha/res003_no008",
       "sha256": "696ad40ba75c5eb05cb447752dc9581e75c4d47004b59f535da048e8c46fcd2b",
       "size": 675181,
@@ -465,7 +465,7 @@
       "height": 992
     },
     {
-      "path": "res003_no008/normal-2.png",
+      "path": "res003_no008/normal.png",
       "bundleName": "character/member_gacha/res003_no008",
       "sha256": "926510764dc9b8a90eeca6d15ddbc27e99600c69daff8b6fb09c1ba804cb1afc",
       "size": 760992,
@@ -489,7 +489,7 @@
       "height": 1005
     },
     {
-      "path": "res003_no015/normal.png",
+      "path": "res003_no015/normal-2.png",
       "bundleName": "character/member_gacha/res003_no015",
       "sha256": "a627e0131502485cbff29bbb5049af95c506a93536852a9e2576c8acccc8fdaf",
       "size": 448260,
@@ -497,7 +497,7 @@
       "height": 1014
     },
     {
-      "path": "res003_no015/normal-2.png",
+      "path": "res003_no015/normal.png",
       "bundleName": "character/member_gacha/res003_no015",
       "sha256": "3e701f336a18990ed49885f105d597178c1a9090ed93f1fe2b3249d2474154ce",
       "size": 533194,
@@ -569,7 +569,7 @@
       "height": 1002
     },
     {
-      "path": "res003_no033/normal.png",
+      "path": "res003_no033/normal-2.png",
       "bundleName": "character/member_gacha/res003_no033",
       "sha256": "fef31f9abf013b9bcf190dfec8d699d54ff71cf8efab8b8d4a8b7ebbb625c8b0",
       "size": 619819,
@@ -577,7 +577,7 @@
       "height": 1014
     },
     {
-      "path": "res003_no033/normal-2.png",
+      "path": "res003_no033/normal.png",
       "bundleName": "character/member_gacha/res003_no033",
       "sha256": "6a2835b90e112d2c74bd6423903d95870d74b0b32d038e75c0b87ced44ab00b1",
       "size": 694473,
@@ -585,7 +585,7 @@
       "height": 1170
     },
     {
-      "path": "res003_no036/normal.png",
+      "path": "res003_no036/normal-2.png",
       "bundleName": "character/member_gacha/res003_no036",
       "sha256": "5d51aefabf1b90dd7eaca77df9ec00477306cc86e8d5c8d87c7ec1407510e695",
       "size": 565169,
@@ -593,7 +593,7 @@
       "height": 996
     },
     {
-      "path": "res003_no036/normal-2.png",
+      "path": "res003_no036/normal.png",
       "bundleName": "character/member_gacha/res003_no036",
       "sha256": "0f237ed5c96bd32978f8059bc3296850c700bb1024ac9c52cfed60b5bb2bbb44",
       "size": 641904,
@@ -633,7 +633,7 @@
       "height": 992
     },
     {
-      "path": "res003_no051/normal.png",
+      "path": "res003_no051/normal-2.png",
       "bundleName": "character/member_gacha/res003_no051",
       "sha256": "62d71edacab080d61d80342159b93a7ed5b4c5c1a0f3abefce39b42ef15e5283",
       "size": 513067,
@@ -641,7 +641,7 @@
       "height": 1018
     },
     {
-      "path": "res003_no051/normal-2.png",
+      "path": "res003_no051/normal.png",
       "bundleName": "character/member_gacha/res003_no051",
       "sha256": "f12ac0ef33b9726a0de082bbf22a43f760a27a60ce29876bfb0a2997e50103c8",
       "size": 560775,
@@ -649,7 +649,7 @@
       "height": 1170
     },
     {
-      "path": "res003_no055/normal.png",
+      "path": "res003_no055/normal-2.png",
       "bundleName": "character/member_gacha/res003_no055",
       "sha256": "3827a37b718291dd8fd05d0cf37a33f5dd1f29b1abf9b96fcdc1bd4f87fb0cb9",
       "size": 432531,
@@ -657,7 +657,7 @@
       "height": 1005
     },
     {
-      "path": "res003_no055/normal-2.png",
+      "path": "res003_no055/normal.png",
       "bundleName": "character/member_gacha/res003_no055",
       "sha256": "7e00bbace3d03eb27f38db6c1962cf1a604f034ac603516abe3536600e67bbd9",
       "size": 482551,
@@ -665,7 +665,7 @@
       "height": 1170
     },
     {
-      "path": "res004_no002/normal.png",
+      "path": "res004_no002/normal-2.png",
       "bundleName": "character/member_gacha/res004_no002",
       "sha256": "43d54fab2117fe7b31e9dd2a89d337dd9a2eb55c7fa26f0443b0397cec496dc8",
       "size": 456288,
@@ -673,7 +673,7 @@
       "height": 1171
     },
     {
-      "path": "res004_no002/normal-2.png",
+      "path": "res004_no002/normal.png",
       "bundleName": "character/member_gacha/res004_no002",
       "sha256": "ae697c9f492e0c85be7f95bf50ecfbba7fff5cb8e02bad2f2bc5e9fe910ab5eb",
       "size": 534004,
@@ -713,7 +713,7 @@
       "height": 998
     },
     {
-      "path": "res004_no014/normal.png",
+      "path": "res004_no014/normal-2.png",
       "bundleName": "character/member_gacha/res004_no014",
       "sha256": "d1348e9b4566836fb48af4edf3982718a00d6056b20b46a8be5eb80b9bf65bcd",
       "size": 606627,
@@ -721,7 +721,7 @@
       "height": 993
     },
     {
-      "path": "res004_no014/normal-2.png",
+      "path": "res004_no014/normal.png",
       "bundleName": "character/member_gacha/res004_no014",
       "sha256": "072353d0722598e3b668059771f6f13e4cca7db0111a0afcea06bcd7973cbed6",
       "size": 850855,
@@ -745,7 +745,7 @@
       "height": 1012
     },
     {
-      "path": "res004_no022/normal.png",
+      "path": "res004_no022/normal-2.png",
       "bundleName": "character/member_gacha/res004_no022",
       "sha256": "7455b9fcf15394b4846a07f4074e33f7f0486e39534f25c6d2aca79e84b1ec7d",
       "size": 525321,
@@ -753,7 +753,7 @@
       "height": 992
     },
     {
-      "path": "res004_no022/normal-2.png",
+      "path": "res004_no022/normal.png",
       "bundleName": "character/member_gacha/res004_no022",
       "sha256": "43c48e121c72e34c9d2e9d4d70738064d77388cb9e1f5629bc7315364bf27a8f",
       "size": 617509,
@@ -761,7 +761,7 @@
       "height": 1171
     },
     {
-      "path": "res004_no023/normal.png",
+      "path": "res004_no023/normal-2.png",
       "bundleName": "character/member_gacha/res004_no023",
       "sha256": "4fdec10cc7c203062eb36a25350cebdc205d7d38b5084e207e05484e720b2c34",
       "size": 419788,
@@ -769,7 +769,7 @@
       "height": 990
     },
     {
-      "path": "res004_no023/normal-2.png",
+      "path": "res004_no023/normal.png",
       "bundleName": "character/member_gacha/res004_no023",
       "sha256": "fe9575e2c210c45ff2a58806dab7958440bd274612e10e6adb3cf111d146c4d0",
       "size": 499221,
@@ -841,7 +841,7 @@
       "height": 973
     },
     {
-      "path": "res004_no041/normal.png",
+      "path": "res004_no041/normal-2.png",
       "bundleName": "character/member_gacha/res004_no041",
       "sha256": "0774df6a8be32defff171f725d38686194140b9267d5e04f4d66f4ec54dde6bf",
       "size": 598092,
@@ -849,7 +849,7 @@
       "height": 1021
     },
     {
-      "path": "res004_no041/normal-2.png",
+      "path": "res004_no041/normal.png",
       "bundleName": "character/member_gacha/res004_no041",
       "sha256": "08108d55f58e5dd4a6569e298d6bbe11091c9dbd8b99ff872f92957e12e26a8b",
       "size": 665940,
@@ -873,7 +873,7 @@
       "height": 1018
     },
     {
-      "path": "res004_no051/normal.png",
+      "path": "res004_no051/normal-2.png",
       "bundleName": "character/member_gacha/res004_no051",
       "sha256": "579488764010846e19ba06e66e47191a10f338133da23883536be099f01baa53",
       "size": 721284,
@@ -881,7 +881,7 @@
       "height": 1000
     },
     {
-      "path": "res004_no051/normal-2.png",
+      "path": "res004_no051/normal.png",
       "bundleName": "character/member_gacha/res004_no051",
       "sha256": "de8c8fad7750afcdf444ee7a9eece9c3634a67beb009395a42a66ba403ae844d",
       "size": 747895,
@@ -905,7 +905,7 @@
       "height": 1057
     },
     {
-      "path": "res005_no002/normal.png",
+      "path": "res005_no002/normal-2.png",
       "bundleName": "character/member_gacha/res005_no002",
       "sha256": "ffd1e01162e7afde5755f822d37362885bb36946394520ea36595e0e972c8802",
       "size": 537537,
@@ -913,7 +913,7 @@
       "height": 955
     },
     {
-      "path": "res005_no002/normal-2.png",
+      "path": "res005_no002/normal.png",
       "bundleName": "character/member_gacha/res005_no002",
       "sha256": "7dd0f33dca13c6fa3de932e8711ec4edde6f00a2c32262c63e807631ed8b3658",
       "size": 622752,
@@ -1033,7 +1033,7 @@
       "height": 992
     },
     {
-      "path": "res005_no029/normal.png",
+      "path": "res005_no029/normal-2.png",
       "bundleName": "character/member_gacha/res005_no029",
       "sha256": "4b5d9fdb3ee054fdedcc8de50b8cc9d48e797de631861908598d68ca29da72d1",
       "size": 610289,
@@ -1041,7 +1041,7 @@
       "height": 1039
     },
     {
-      "path": "res005_no029/normal-2.png",
+      "path": "res005_no029/normal.png",
       "bundleName": "character/member_gacha/res005_no029",
       "sha256": "52953b34005ea3920822880dc4ea56b775ce5fb67d321b7577819709e4d2da05",
       "size": 696644,
@@ -1049,7 +1049,7 @@
       "height": 1170
     },
     {
-      "path": "res005_no038/normal.png",
+      "path": "res005_no038/normal-2.png",
       "bundleName": "character/member_gacha/res005_no038",
       "sha256": "0827be59c50fd315d314d4b278464544eea7744615cdaf41c8b42e4f67eb8d13",
       "size": 469637,
@@ -1057,7 +1057,7 @@
       "height": 979
     },
     {
-      "path": "res005_no038/normal-2.png",
+      "path": "res005_no038/normal.png",
       "bundleName": "character/member_gacha/res005_no038",
       "sha256": "5903efb6ca118b6fe0f7ac79aaf858ab79f8154e81dac7a400c249d01d755094",
       "size": 556348,
@@ -1065,7 +1065,7 @@
       "height": 1170
     },
     {
-      "path": "res005_no040/normal.png",
+      "path": "res005_no040/normal-2.png",
       "bundleName": "character/member_gacha/res005_no040",
       "sha256": "61aa7797361c0c9c09d470ac83f52a140f5d14af8c2fad7ca47e230a6c060c66",
       "size": 532668,
@@ -1073,7 +1073,7 @@
       "height": 1023
     },
     {
-      "path": "res005_no040/normal-2.png",
+      "path": "res005_no040/normal.png",
       "bundleName": "character/member_gacha/res005_no040",
       "sha256": "0870ed2aec6b47a06dfa6343193603c7a8d25e88385896bb5adbb523f4cdcc5a",
       "size": 612930,
@@ -1081,7 +1081,7 @@
       "height": 1170
     },
     {
-      "path": "res005_no042/normal.png",
+      "path": "res005_no042/normal-2.png",
       "bundleName": "character/member_gacha/res005_no042",
       "sha256": "45648deb20b0e94ed7d35f2855fe24848189d62997e9c9d92c90cf4839d0ee18",
       "size": 500931,
@@ -1089,7 +1089,7 @@
       "height": 1069
     },
     {
-      "path": "res005_no042/normal-2.png",
+      "path": "res005_no042/normal.png",
       "bundleName": "character/member_gacha/res005_no042",
       "sha256": "ea7c6b181d5f27ac83616f0e7bd06fd6e3d04394cc680900a904cee935430c22",
       "size": 581073,
@@ -1097,7 +1097,7 @@
       "height": 1170
     },
     {
-      "path": "res005_no049/normal.png",
+      "path": "res005_no049/normal-2.png",
       "bundleName": "character/member_gacha/res005_no049",
       "sha256": "314241e77acf5b555d752016084539f52e4e6e58af3c88fe3fec6ed257ab855f",
       "size": 743317,
@@ -1105,7 +1105,7 @@
       "height": 1170
     },
     {
-      "path": "res005_no049/normal-2.png",
+      "path": "res005_no049/normal.png",
       "bundleName": "character/member_gacha/res005_no049",
       "sha256": "3ae91df8f26dff0e2681b85145b0a6e8129a3e6c3b239308ba9a844aaab92197",
       "size": 776662,
@@ -1113,7 +1113,7 @@
       "height": 1170
     },
     {
-      "path": "res006_no002/normal.png",
+      "path": "res006_no002/normal-2.png",
       "bundleName": "character/member_gacha/res006_no002",
       "sha256": "20728a6fbb835b49e05ac2bd1a44b44781d5b0be34e8784a8e4f250741f87ea1",
       "size": 510162,
@@ -1121,7 +1121,7 @@
       "height": 990
     },
     {
-      "path": "res006_no002/normal-2.png",
+      "path": "res006_no002/normal.png",
       "bundleName": "character/member_gacha/res006_no002",
       "sha256": "97c5c7496689d379c33bfb20cf65a08bf0ff96c079acdfd3f03a027e5d470239",
       "size": 618930,
@@ -1129,7 +1129,7 @@
       "height": 1171
     },
     {
-      "path": "res006_no006/normal.png",
+      "path": "res006_no006/normal-2.png",
       "bundleName": "character/member_gacha/res006_no006",
       "sha256": "76a016707afc02a46691025cef1a8831a26cb6b8fabffe33a74294206b002bff",
       "size": 675054,
@@ -1137,7 +1137,7 @@
       "height": 1105
     },
     {
-      "path": "res006_no006/normal-2.png",
+      "path": "res006_no006/normal.png",
       "bundleName": "character/member_gacha/res006_no006",
       "sha256": "224dbc4446d82c3f5a13f4e8ad80df21f7139bba1279472f89e80d19d58b862c",
       "size": 779283,
@@ -1145,7 +1145,7 @@
       "height": 1171
     },
     {
-      "path": "res006_no012/normal.png",
+      "path": "res006_no012/normal-2.png",
       "bundleName": "character/member_gacha/res006_no012",
       "sha256": "f2f0f4e021e609b94c84e746f47888073a77fc931ee84ffed9dcf1a7af07d9aa",
       "size": 754215,
@@ -1153,7 +1153,7 @@
       "height": 1027
     },
     {
-      "path": "res006_no012/normal-2.png",
+      "path": "res006_no012/normal.png",
       "bundleName": "character/member_gacha/res006_no012",
       "sha256": "72535a5e894aab24425f910f84814a6215f66cbca86aaf6aea7b39c0aa800b6e",
       "size": 1187583,
@@ -1161,7 +1161,7 @@
       "height": 1171
     },
     {
-      "path": "res006_no014/normal.png",
+      "path": "res006_no014/normal-2.png",
       "bundleName": "character/member_gacha/res006_no014",
       "sha256": "8984dc0d81fff51e608b7088baddf7f21a9ff2cfe95e1e2dc9cac2cf8c90eaab",
       "size": 467221,
@@ -1169,7 +1169,7 @@
       "height": 979
     },
     {
-      "path": "res006_no014/normal-2.png",
+      "path": "res006_no014/normal.png",
       "bundleName": "character/member_gacha/res006_no014",
       "sha256": "017d858f7f71874b66708a44ab3ba849315bf23df4bfd593a6d8ff073df737bb",
       "size": 540243,
@@ -1177,7 +1177,7 @@
       "height": 1171
     },
     {
-      "path": "res006_no018/normal.png",
+      "path": "res006_no018/normal-2.png",
       "bundleName": "character/member_gacha/res006_no018",
       "sha256": "2be407d33ffb9874833083294082339ff05829255828ff389d75ccb1f91e09dd",
       "size": 525462,
@@ -1185,7 +1185,7 @@
       "height": 983
     },
     {
-      "path": "res006_no018/normal-2.png",
+      "path": "res006_no018/normal.png",
       "bundleName": "character/member_gacha/res006_no018",
       "sha256": "a3d5ec4ec3a7c3bae708871cfd55aad7bf0f530b2d98de961dea8247b8adbd44",
       "size": 620512,
@@ -1225,7 +1225,7 @@
       "height": 982
     },
     {
-      "path": "res006_no028/normal.png",
+      "path": "res006_no028/normal-2.png",
       "bundleName": "character/member_gacha/res006_no028",
       "sha256": "f983f8e5e4d02219f32be68deaf75644af1a3708e42d1d88432e932a10b59378",
       "size": 504571,
@@ -1233,7 +1233,7 @@
       "height": 996
     },
     {
-      "path": "res006_no028/normal-2.png",
+      "path": "res006_no028/normal.png",
       "bundleName": "character/member_gacha/res006_no028",
       "sha256": "1f2e37ffbac61b786b6dba22048a02e676f9f19722ffc551dbdc1b5f94b151d3",
       "size": 597799,
@@ -1273,7 +1273,7 @@
       "height": 1009
     },
     {
-      "path": "res006_no042/normal.png",
+      "path": "res006_no042/normal-2.png",
       "bundleName": "character/member_gacha/res006_no042",
       "sha256": "2c28e26ecd38bf213a2805255871ae64323d30fcc4d34f707582dc978fb7a1f7",
       "size": 558862,
@@ -1281,7 +1281,7 @@
       "height": 1012
     },
     {
-      "path": "res006_no042/normal-2.png",
+      "path": "res006_no042/normal.png",
       "bundleName": "character/member_gacha/res006_no042",
       "sha256": "32df407cf99b396c76dfd770739aeb683190182fdd4843c69a9f7dae745f6d6d",
       "size": 640299,
@@ -1289,7 +1289,7 @@
       "height": 1170
     },
     {
-      "path": "res006_no043/normal.png",
+      "path": "res006_no043/normal-2.png",
       "bundleName": "character/member_gacha/res006_no043",
       "sha256": "7ab42da76290480f9b64ad9be673c8848c957d0bb9a89dd47b9f348db9ed735d",
       "size": 455311,
@@ -1297,7 +1297,7 @@
       "height": 1003
     },
     {
-      "path": "res006_no043/normal-2.png",
+      "path": "res006_no043/normal.png",
       "bundleName": "character/member_gacha/res006_no043",
       "sha256": "8dea0380aaddfe14198946b104414490e5c1fda510288f0ccc0545d3df0ffc4b",
       "size": 523263,
@@ -1321,7 +1321,7 @@
       "height": 1009
     },
     {
-      "path": "res006_no057/normal.png",
+      "path": "res006_no057/normal-2.png",
       "bundleName": "character/member_gacha/res006_no057",
       "sha256": "fc4b733bf39d491e050d4b8cef165f8827fea4bbcace2444ad3dcc81c45b9b27",
       "size": 446403,
@@ -1329,7 +1329,7 @@
       "height": 1028
     },
     {
-      "path": "res006_no057/normal-2.png",
+      "path": "res006_no057/normal.png",
       "bundleName": "character/member_gacha/res006_no057",
       "sha256": "dffbab93b3dcf9664719ffdf16b23e01f8f900bffa0b412d07a1f10bf059e021",
       "size": 499623,
@@ -1353,7 +1353,7 @@
       "height": 1117
     },
     {
-      "path": "res007_no007/normal.png",
+      "path": "res007_no007/normal-2.png",
       "bundleName": "character/member_gacha/res007_no007",
       "sha256": "bcb05bd60fa75186c0e3cc3326d7c2ba1bb7a394fcc96c738e9a6070a8746643",
       "size": 667478,
@@ -1361,7 +1361,7 @@
       "height": 1005
     },
     {
-      "path": "res007_no007/normal-2.png",
+      "path": "res007_no007/normal.png",
       "bundleName": "character/member_gacha/res007_no007",
       "sha256": "02b6b09efaa6073732c314e0278e8377461834ca579645f1a979facd5603c6f0",
       "size": 758938,
@@ -1401,7 +1401,7 @@
       "height": 1021
     },
     {
-      "path": "res007_no016/normal.png",
+      "path": "res007_no016/normal-2.png",
       "bundleName": "character/member_gacha/res007_no016",
       "sha256": "c3cf693e648cd9768ce4aa73cd575b1ee50d96f07fcdaa1d6675cb48330bb69d",
       "size": 1045536,
@@ -1409,7 +1409,7 @@
       "height": 997
     },
     {
-      "path": "res007_no016/normal-2.png",
+      "path": "res007_no016/normal.png",
       "bundleName": "character/member_gacha/res007_no016",
       "sha256": "1952f0ea03a95e87f41043b85fa186d0801df1e6e7ca05a0b963bf478e947eb4",
       "size": 1637173,
@@ -1417,7 +1417,7 @@
       "height": 1171
     },
     {
-      "path": "res007_no023/normal.png",
+      "path": "res007_no023/normal-2.png",
       "bundleName": "character/member_gacha/res007_no023",
       "sha256": "b0e2f95ed196e19546184094ee641af708ce8da93d8997d53fb50e5fe1074482",
       "size": 589370,
@@ -1425,7 +1425,7 @@
       "height": 991
     },
     {
-      "path": "res007_no023/normal-2.png",
+      "path": "res007_no023/normal.png",
       "bundleName": "character/member_gacha/res007_no023",
       "sha256": "bef644852c7cf47d73d163f44d935bb1c704096695bd977c4ee294459a498bbc",
       "size": 684891,
@@ -1433,7 +1433,7 @@
       "height": 1171
     },
     {
-      "path": "res007_no026/normal.png",
+      "path": "res007_no026/normal-2.png",
       "bundleName": "character/member_gacha/res007_no026",
       "sha256": "dfa8a5c3819d833bb1ac856326d197fd9a0b6625a4020e62f78ab557c19740ab",
       "size": 461404,
@@ -1441,7 +1441,7 @@
       "height": 972
     },
     {
-      "path": "res007_no026/normal-2.png",
+      "path": "res007_no026/normal.png",
       "bundleName": "character/member_gacha/res007_no026",
       "sha256": "b9b61f7571be9710514defaa49591e399b0b2d5c806a9170f0c440348cd5b1e0",
       "size": 554126,
@@ -1513,7 +1513,7 @@
       "height": 1055
     },
     {
-      "path": "res007_no041/normal.png",
+      "path": "res007_no041/normal-2.png",
       "bundleName": "character/member_gacha/res007_no041",
       "sha256": "b91710488bb10645fcf61746699bace7aafce6aec1371086ebe20a1390e25922",
       "size": 513915,
@@ -1521,7 +1521,7 @@
       "height": 1009
     },
     {
-      "path": "res007_no041/normal-2.png",
+      "path": "res007_no041/normal.png",
       "bundleName": "character/member_gacha/res007_no041",
       "sha256": "da3a576f160b37fa0a296df121a73af3dec1aa0b608821b5302529d317a1fef9",
       "size": 597040,
@@ -1545,7 +1545,7 @@
       "height": 1007
     },
     {
-      "path": "res007_no054/normal.png",
+      "path": "res007_no054/normal-2.png",
       "bundleName": "character/member_gacha/res007_no054",
       "sha256": "67dbc83bf1ac5b92520d5aa911c62fa2b84e5f9b9a40f0803c9176d0636fff95",
       "size": 521980,
@@ -1553,7 +1553,7 @@
       "height": 1013
     },
     {
-      "path": "res007_no054/normal-2.png",
+      "path": "res007_no054/normal.png",
       "bundleName": "character/member_gacha/res007_no054",
       "sha256": "9dac109e2d851510dbaf4ce784d82e2fe112efc5dcb3b556590b4fbf680f1d0c",
       "size": 570027,
@@ -1609,7 +1609,7 @@
       "height": 1050
     },
     {
-      "path": "res008_no014/normal.png",
+      "path": "res008_no014/normal-2.png",
       "bundleName": "character/member_gacha/res008_no014",
       "sha256": "dc20e338a8f74b25ff5fe943a1aec74cf03e43c7ec90f0996061d25a361a8699",
       "size": 777569,
@@ -1617,7 +1617,7 @@
       "height": 1095
     },
     {
-      "path": "res008_no014/normal-2.png",
+      "path": "res008_no014/normal.png",
       "bundleName": "character/member_gacha/res008_no014",
       "sha256": "63576f09e5ff2807c6fb2bce57ad3a343b5bb5c173e4a96bd14e85237be071bd",
       "size": 856082,
@@ -1641,7 +1641,7 @@
       "height": 997
     },
     {
-      "path": "res008_no021/normal.png",
+      "path": "res008_no021/normal-2.png",
       "bundleName": "character/member_gacha/res008_no021",
       "sha256": "0f29353ce7294fdd840d95af44b35a540c28dee899c3cc65679a1267f53cf0c1",
       "size": 465711,
@@ -1649,7 +1649,7 @@
       "height": 998
     },
     {
-      "path": "res008_no021/normal-2.png",
+      "path": "res008_no021/normal.png",
       "bundleName": "character/member_gacha/res008_no021",
       "sha256": "c15312290eb87c94627f59b2ce0dff4a9b384ee61379d8bc5ed941cfb0f9d65b",
       "size": 552641,
@@ -1657,7 +1657,7 @@
       "height": 1171
     },
     {
-      "path": "res008_no022/normal.png",
+      "path": "res008_no022/normal-2.png",
       "bundleName": "character/member_gacha/res008_no022",
       "sha256": "0774248aa58fc9d3092262822dae93ac2da5fb1c20849dff09178b110c9b2251",
       "size": 610096,
@@ -1665,7 +1665,7 @@
       "height": 1106
     },
     {
-      "path": "res008_no022/normal-2.png",
+      "path": "res008_no022/normal.png",
       "bundleName": "character/member_gacha/res008_no022",
       "sha256": "0a93419b1690b363700933a62664652287712dfa4ce926408454ca1d86d07ec4",
       "size": 818792,
@@ -1673,7 +1673,7 @@
       "height": 1171
     },
     {
-      "path": "res008_no028/normal.png",
+      "path": "res008_no028/normal-2.png",
       "bundleName": "character/member_gacha/res008_no028",
       "sha256": "d2a677117d408f3a7e25093bebdd5b1d645f74b2eefee44e9b497030c5bbc9b9",
       "size": 645761,
@@ -1681,7 +1681,7 @@
       "height": 985
     },
     {
-      "path": "res008_no028/normal-2.png",
+      "path": "res008_no028/normal.png",
       "bundleName": "character/member_gacha/res008_no028",
       "sha256": "862005e57cb94108ecde34df651c9eafb76e75fdad1b8c69ef7972cdadb6380a",
       "size": 743377,
@@ -1705,7 +1705,7 @@
       "height": 1060
     },
     {
-      "path": "res008_no033/normal.png",
+      "path": "res008_no033/normal-2.png",
       "bundleName": "character/member_gacha/res008_no033",
       "sha256": "b15ba7fb295cbd7d035a6fc76448dfe3ec63c207dad95826b40263d362c54395",
       "size": 744492,
@@ -1713,7 +1713,7 @@
       "height": 1031
     },
     {
-      "path": "res008_no033/normal-2.png",
+      "path": "res008_no033/normal.png",
       "bundleName": "character/member_gacha/res008_no033",
       "sha256": "8c07d869083e55c47ef38bfda46a3b5a2d010da5e7e55a1936f2cb23338ba0f9",
       "size": 870096,
@@ -1721,7 +1721,7 @@
       "height": 1170
     },
     {
-      "path": "res008_no041/normal.png",
+      "path": "res008_no041/normal-2.png",
       "bundleName": "character/member_gacha/res008_no041",
       "sha256": "04e7a5114e3dbe181cccde29d8802e8cc42cd2cc7bea05928c18987d3f201c8c",
       "size": 380648,
@@ -1729,7 +1729,7 @@
       "height": 1020
     },
     {
-      "path": "res008_no041/normal-2.png",
+      "path": "res008_no041/normal.png",
       "bundleName": "character/member_gacha/res008_no041",
       "sha256": "08b4016cdcba78cc6a411eca6d10f34b8917d58afb29c1d0943a1c8f4e10f2e6",
       "size": 452294,
@@ -1737,7 +1737,7 @@
       "height": 1170
     },
     {
-      "path": "res008_no044/normal.png",
+      "path": "res008_no044/normal-2.png",
       "bundleName": "character/member_gacha/res008_no044",
       "sha256": "63a00a094f0ef20aa2defbe1b047fb12fb951d61a34442df672a6af7fb541650",
       "size": 707309,
@@ -1745,7 +1745,7 @@
       "height": 1016
     },
     {
-      "path": "res008_no044/normal-2.png",
+      "path": "res008_no044/normal.png",
       "bundleName": "character/member_gacha/res008_no044",
       "sha256": "229047a5296e6fb194957f0246f398384b5d04ea0095e870696a2519fecd5d30",
       "size": 764755,
@@ -1753,7 +1753,7 @@
       "height": 1170
     },
     {
-      "path": "res008_no047/normal.png",
+      "path": "res008_no047/normal-2.png",
       "bundleName": "character/member_gacha/res008_no047",
       "sha256": "4a998b478264bd12ea8cd0b38a072072e1859c53f685bbbbdfcdf2b13a85a7a0",
       "size": 651010,
@@ -1761,7 +1761,7 @@
       "height": 997
     },
     {
-      "path": "res008_no047/normal-2.png",
+      "path": "res008_no047/normal.png",
       "bundleName": "character/member_gacha/res008_no047",
       "sha256": "0ba93d6466c0385b6f4ad2c1c195166ebab77b052a319be98f658fdb19fd2706",
       "size": 689981,
@@ -1769,7 +1769,7 @@
       "height": 1170
     },
     {
-      "path": "res008_no055/normal.png",
+      "path": "res008_no055/normal-2.png",
       "bundleName": "character/member_gacha/res008_no055",
       "sha256": "966bba577ed18af57becfbb99c6dd1c305aa70532ceb0e8a81b8739b56dcf4c3",
       "size": 737982,
@@ -1777,7 +1777,7 @@
       "height": 1040
     },
     {
-      "path": "res008_no055/normal-2.png",
+      "path": "res008_no055/normal.png",
       "bundleName": "character/member_gacha/res008_no055",
       "sha256": "96acb9ca2ae7cd396fd35e3337000d0015f0313fd7d236c4041d2e417f5e1db7",
       "size": 787342,
@@ -1801,7 +1801,7 @@
       "height": 953
     },
     {
-      "path": "res009_no010/normal.png",
+      "path": "res009_no010/normal-2.png",
       "bundleName": "character/member_gacha/res009_no010",
       "sha256": "48fd6ff81c8b279ad5d0482b564f9ff1ec218432079fbfa05c18f38e61291a2d",
       "size": 796599,
@@ -1809,7 +1809,7 @@
       "height": 995
     },
     {
-      "path": "res009_no010/normal-2.png",
+      "path": "res009_no010/normal.png",
       "bundleName": "character/member_gacha/res009_no010",
       "sha256": "8a949505b4d3faeb603d9700e1d2da446e9015c452436cba4f3fadbd9e669823",
       "size": 874260,
@@ -1817,7 +1817,7 @@
       "height": 1171
     },
     {
-      "path": "res009_no013/normal.png",
+      "path": "res009_no013/normal-2.png",
       "bundleName": "character/member_gacha/res009_no013",
       "sha256": "2f13547348b64c509ca683a313d11860cce247a5d436ffa19d0d61feee29e1ce",
       "size": 549319,
@@ -1825,7 +1825,7 @@
       "height": 997
     },
     {
-      "path": "res009_no013/normal-2.png",
+      "path": "res009_no013/normal.png",
       "bundleName": "character/member_gacha/res009_no013",
       "sha256": "1e5151808845e2770a3ae60ffa37019873053ce3f3e982a603fa561fc6e5f500",
       "size": 629043,
@@ -1865,7 +1865,7 @@
       "height": 980
     },
     {
-      "path": "res009_no024/normal.png",
+      "path": "res009_no024/normal-2.png",
       "bundleName": "character/member_gacha/res009_no024",
       "sha256": "79403fa1d7e22881c2e269b68cfb472ae188b58665a104f80de849b0c5251e0c",
       "size": 436417,
@@ -1873,7 +1873,7 @@
       "height": 974
     },
     {
-      "path": "res009_no024/normal-2.png",
+      "path": "res009_no024/normal.png",
       "bundleName": "character/member_gacha/res009_no024",
       "sha256": "5237002fc484abcc7acffafad5af02f270747c0c5d2f6b823d884cd3c0fba8ff",
       "size": 519835,
@@ -1881,7 +1881,7 @@
       "height": 1171
     },
     {
-      "path": "res009_no025/normal.png",
+      "path": "res009_no025/normal-2.png",
       "bundleName": "character/member_gacha/res009_no025",
       "sha256": "95261e31dad2a7404a26cd0cb4dd34f4643b4e55a2ecfdab626cdd5d585d333b",
       "size": 477545,
@@ -1889,7 +1889,7 @@
       "height": 981
     },
     {
-      "path": "res009_no025/normal-2.png",
+      "path": "res009_no025/normal.png",
       "bundleName": "character/member_gacha/res009_no025",
       "sha256": "6d0c3bebb710b991fa00765f9c9f38adc2db8464b3c60829aa6e4e8269f3743b",
       "size": 556338,
@@ -1913,7 +1913,7 @@
       "height": 1000
     },
     {
-      "path": "res009_no031/normal.png",
+      "path": "res009_no031/normal-2.png",
       "bundleName": "character/member_gacha/res009_no031",
       "sha256": "46055d0de382d755f9f3d34ddd446e20a80a9c2f214ee1c074996ed710a77305",
       "size": 695942,
@@ -1921,7 +1921,7 @@
       "height": 1043
     },
     {
-      "path": "res009_no031/normal-2.png",
+      "path": "res009_no031/normal.png",
       "bundleName": "character/member_gacha/res009_no031",
       "sha256": "c00a37f6cd6b892b4f82053618cf86e52a26aab29d0f2f444403d95ddddf808d",
       "size": 785578,
@@ -1929,7 +1929,7 @@
       "height": 1170
     },
     {
-      "path": "res009_no035/normal.png",
+      "path": "res009_no035/normal-2.png",
       "bundleName": "character/member_gacha/res009_no035",
       "sha256": "52d45f96229e8ac11ef36c06a8ef0067d802d2e6faad477748076bd979e1d867",
       "size": 552775,
@@ -1937,7 +1937,7 @@
       "height": 996
     },
     {
-      "path": "res009_no035/normal-2.png",
+      "path": "res009_no035/normal.png",
       "bundleName": "character/member_gacha/res009_no035",
       "sha256": "53d13ae997c8ef91b75d5006567caf213f89e21ad95e6120754c3c042592453a",
       "size": 634117,
@@ -1945,7 +1945,7 @@
       "height": 1170
     },
     {
-      "path": "res009_no041/normal.png",
+      "path": "res009_no041/normal-2.png",
       "bundleName": "character/member_gacha/res009_no041",
       "sha256": "c2964056f2b5e9316724c66b9ab42065bba6d13210eb2204b3cce719dcdf9f92",
       "size": 483509,
@@ -1953,7 +1953,7 @@
       "height": 1002
     },
     {
-      "path": "res009_no041/normal-2.png",
+      "path": "res009_no041/normal.png",
       "bundleName": "character/member_gacha/res009_no041",
       "sha256": "03b2e9f1cd509841236e6256d3c25d49e29e3f1af6730e1216cb8a81731a3846",
       "size": 553332,
@@ -2089,7 +2089,7 @@
       "height": 979
     },
     {
-      "path": "res010_no025/normal.png",
+      "path": "res010_no025/normal-2.png",
       "bundleName": "character/member_gacha/res010_no025",
       "sha256": "9e608cf385dff8cae8ca0bf06029d5da7d1b08f88c698a2ea95241f44d9b4eef",
       "size": 594892,
@@ -2097,7 +2097,7 @@
       "height": 978
     },
     {
-      "path": "res010_no025/normal-2.png",
+      "path": "res010_no025/normal.png",
       "bundleName": "character/member_gacha/res010_no025",
       "sha256": "a0b8e3df7a7372db7a795c035e4a6e60bb652f985c9405d1b1d8b0eabfa99a5a",
       "size": 678296,
@@ -2113,7 +2113,7 @@
       "height": null
     },
     {
-      "path": "res010_no028/normal.png",
+      "path": "res010_no028/normal-2.png",
       "bundleName": "character/member_gacha/res010_no028",
       "sha256": "a702e763e49892cc454ddf7f4260351c1698b691649cb5f498313203caf8194e",
       "size": 580053,
@@ -2121,7 +2121,7 @@
       "height": 1006
     },
     {
-      "path": "res010_no028/normal-2.png",
+      "path": "res010_no028/normal.png",
       "bundleName": "character/member_gacha/res010_no028",
       "sha256": "cd54cd6d4b6d8ed807f480e869535570c51630f3def77d7f783e1000c27ac968",
       "size": 653195,
@@ -2129,7 +2129,7 @@
       "height": 1170
     },
     {
-      "path": "res010_no029/normal.png",
+      "path": "res010_no029/normal-2.png",
       "bundleName": "character/member_gacha/res010_no029",
       "sha256": "77763c246aa4eeb13159dd59cfab0860938b797aee09916e7dde0135d455a451",
       "size": 459100,
@@ -2137,7 +2137,7 @@
       "height": 992
     },
     {
-      "path": "res010_no029/normal-2.png",
+      "path": "res010_no029/normal.png",
       "bundleName": "character/member_gacha/res010_no029",
       "sha256": "bbbee8e0164d3834a360f67e7c8d4ed32aba6a2009c12818a86bfb325aa33125",
       "size": 532081,
@@ -2145,7 +2145,7 @@
       "height": 1170
     },
     {
-      "path": "res010_no031/normal.png",
+      "path": "res010_no031/normal-2.png",
       "bundleName": "character/member_gacha/res010_no031",
       "sha256": "a14808eff1533f2dd2eac9aca7974782f7bf9b5d94b9488645cc44098040a74b",
       "size": 785995,
@@ -2153,7 +2153,7 @@
       "height": 1056
     },
     {
-      "path": "res010_no031/normal-2.png",
+      "path": "res010_no031/normal.png",
       "bundleName": "character/member_gacha/res010_no031",
       "sha256": "08e8ec44e9071f33f15767f741c7d0e104523d6eba4da172d2b853b7cf39056b",
       "size": 881612,
@@ -2161,7 +2161,7 @@
       "height": 1170
     },
     {
-      "path": "res010_no038/normal.png",
+      "path": "res010_no038/normal-2.png",
       "bundleName": "character/member_gacha/res010_no038",
       "sha256": "5ebc7f34c9daedd5a9e52e031db653e2df6805f5b7d6c540de9918359a3ba529",
       "size": 646358,
@@ -2169,7 +2169,7 @@
       "height": 981
     },
     {
-      "path": "res010_no038/normal-2.png",
+      "path": "res010_no038/normal.png",
       "bundleName": "character/member_gacha/res010_no038",
       "sha256": "61e6a123d9bd56c24a0f7b7ea28c304861a7ce1c1d71ef9ea974ce497352610a",
       "size": 731628,
@@ -2177,7 +2177,7 @@
       "height": 1170
     },
     {
-      "path": "res010_no041/normal.png",
+      "path": "res010_no041/normal-2.png",
       "bundleName": "character/member_gacha/res010_no041",
       "sha256": "94b6ff4bfa4a4c56296d45caa98f765b8bb50bf217d549aa6456d5f488bffa1d",
       "size": 660779,
@@ -2185,7 +2185,7 @@
       "height": 993
     },
     {
-      "path": "res010_no041/normal-2.png",
+      "path": "res010_no041/normal.png",
       "bundleName": "character/member_gacha/res010_no041",
       "sha256": "0d6994ac2e8a003c069f9da4b727e9b888daaa0d0705944643b67dde2ec57b1e",
       "size": 732800,
@@ -2193,7 +2193,7 @@
       "height": 1170
     },
     {
-      "path": "res010_no042/normal.png",
+      "path": "res010_no042/normal-2.png",
       "bundleName": "character/member_gacha/res010_no042",
       "sha256": "9876f8d60978ebeb8af003fa3b86489812f9641cf1ce36c11c68208ea07bf194",
       "size": 502863,
@@ -2201,7 +2201,7 @@
       "height": 1040
     },
     {
-      "path": "res010_no042/normal-2.png",
+      "path": "res010_no042/normal.png",
       "bundleName": "character/member_gacha/res010_no042",
       "sha256": "632fa113444b68abf4c81b456a1f954b723d967e0748417e06e36ea5c40ac985",
       "size": 568237,
@@ -2241,7 +2241,7 @@
       "height": 1109
     },
     {
-      "path": "res011_no002/normal.png",
+      "path": "res011_no002/normal-2.png",
       "bundleName": "character/member_gacha/res011_no002",
       "sha256": "19d45ae4fd74860d46737018cc23faaf2c95bfd0c26dfce41f953899b9e75062",
       "size": 431018,
@@ -2249,7 +2249,7 @@
       "height": 979
     },
     {
-      "path": "res011_no002/normal-2.png",
+      "path": "res011_no002/normal.png",
       "bundleName": "character/member_gacha/res011_no002",
       "sha256": "7fdecd99ddcd2a228936f4c6256b4fa50d012c0f549e0d5709b73f7ebbdc439a",
       "size": 517634,
@@ -2273,7 +2273,7 @@
       "height": 983
     },
     {
-      "path": "res011_no011/normal.png",
+      "path": "res011_no011/normal-2.png",
       "bundleName": "character/member_gacha/res011_no011",
       "sha256": "ba69a8521bced966587eb9264a74360bcb8777a07d47f23e3dd7c76426c259b5",
       "size": 529153,
@@ -2281,7 +2281,7 @@
       "height": 998
     },
     {
-      "path": "res011_no011/normal-2.png",
+      "path": "res011_no011/normal.png",
       "bundleName": "character/member_gacha/res011_no011",
       "sha256": "4973ae2b37e36738d8a02215e3af8b0226a2b874193f723d7143d88c9a4bfb8a",
       "size": 655265,
@@ -2289,7 +2289,7 @@
       "height": 1171
     },
     {
-      "path": "res011_no013/normal.png",
+      "path": "res011_no013/normal-2.png",
       "bundleName": "character/member_gacha/res011_no013",
       "sha256": "fdd3f92735e179c94ac9e988ac9a8003edba9d0df62add0b767d40350ab3f54a",
       "size": 575494,
@@ -2297,7 +2297,7 @@
       "height": 1063
     },
     {
-      "path": "res011_no013/normal-2.png",
+      "path": "res011_no013/normal.png",
       "bundleName": "character/member_gacha/res011_no013",
       "sha256": "724b166d9ae4e92beaa0f194764b50a18afabdf442c524731bff99aa6e80ed67",
       "size": 645885,
@@ -2353,7 +2353,7 @@
       "height": 980
     },
     {
-      "path": "res011_no028/normal.png",
+      "path": "res011_no028/normal-2.png",
       "bundleName": "character/member_gacha/res011_no028",
       "sha256": "b88432775b3ad26809e6f0b23f2177f61ac1216af2fe4ee57008fcb5ee5a8e2f",
       "size": 454029,
@@ -2361,7 +2361,7 @@
       "height": 1017
     },
     {
-      "path": "res011_no028/normal-2.png",
+      "path": "res011_no028/normal.png",
       "bundleName": "character/member_gacha/res011_no028",
       "sha256": "eacbd93800ea03e5f41233b355e4b539aeac55ceb5d7f4a69296cfdba8f93811",
       "size": 524101,
@@ -2369,7 +2369,7 @@
       "height": 1171
     },
     {
-      "path": "res011_no029/normal.png",
+      "path": "res011_no029/normal-2.png",
       "bundleName": "character/member_gacha/res011_no029",
       "sha256": "2ce50e6adb4ca92730031ef1a26befdd374235661de12652e2f5794eacae5aa0",
       "size": 570144,
@@ -2377,7 +2377,7 @@
       "height": 1018
     },
     {
-      "path": "res011_no029/normal-2.png",
+      "path": "res011_no029/normal.png",
       "bundleName": "character/member_gacha/res011_no029",
       "sha256": "5eff112adb2868a0f5f4e8d0312db096d840d78c664093a698641096e7715514",
       "size": 647455,
@@ -2385,7 +2385,7 @@
       "height": 1170
     },
     {
-      "path": "res011_no033/normal.png",
+      "path": "res011_no033/normal-2.png",
       "bundleName": "character/member_gacha/res011_no033",
       "sha256": "96c6a8ed1a4f3f01c3edf03011818e288e0433c538ceed811c02ddce58600d82",
       "size": 446633,
@@ -2393,7 +2393,7 @@
       "height": 1036
     },
     {
-      "path": "res011_no033/normal-2.png",
+      "path": "res011_no033/normal.png",
       "bundleName": "character/member_gacha/res011_no033",
       "sha256": "81e9b81c5e558864cceb9f382b228a36180e569b3db7261cee7552f8abce3b8e",
       "size": 528979,
@@ -2417,7 +2417,7 @@
       "height": 1011
     },
     {
-      "path": "res011_no044/normal.png",
+      "path": "res011_no044/normal-2.png",
       "bundleName": "character/member_gacha/res011_no044",
       "sha256": "0eccc37e301f6cd82e38fea6d8c52ad26358acc176413b8f1d59888025c544e8",
       "size": 440671,
@@ -2425,7 +2425,7 @@
       "height": 1021
     },
     {
-      "path": "res011_no044/normal-2.png",
+      "path": "res011_no044/normal.png",
       "bundleName": "character/member_gacha/res011_no044",
       "sha256": "475de6e86e3febc361dab01e12f143b1d01f2c3135c2ad45ad3f49ef29902454",
       "size": 512887,
@@ -2433,7 +2433,7 @@
       "height": 1170
     },
     {
-      "path": "res011_no048/normal.png",
+      "path": "res011_no048/normal-2.png",
       "bundleName": "character/member_gacha/res011_no048",
       "sha256": "460970281551650cf3e1b6ffffaf1ee76f0c7896d0886772f06489eac07a92a7",
       "size": 516167,
@@ -2441,7 +2441,7 @@
       "height": 1014
     },
     {
-      "path": "res011_no048/normal-2.png",
+      "path": "res011_no048/normal.png",
       "bundleName": "character/member_gacha/res011_no048",
       "sha256": "cb94d8ab5bcceb84b0fbf62084b42eeb63be3a77d3ecd261c9d446c519a8b927",
       "size": 545420,
@@ -2465,7 +2465,7 @@
       "height": 975
     },
     {
-      "path": "res012_no006/normal.png",
+      "path": "res012_no006/normal-2.png",
       "bundleName": "character/member_gacha/res012_no006",
       "sha256": "83addd94acdeccde207eeb421fa346b4240b1412fe40451ab95e9acb8a08ac63",
       "size": 451198,
@@ -2473,7 +2473,7 @@
       "height": 977
     },
     {
-      "path": "res012_no006/normal-2.png",
+      "path": "res012_no006/normal.png",
       "bundleName": "character/member_gacha/res012_no006",
       "sha256": "f7f6953d313c36875f13a0556436efeabc9ca154c17cb52f2f449d1401be8449",
       "size": 521752,
@@ -2497,7 +2497,7 @@
       "height": 966
     },
     {
-      "path": "res012_no017/normal.png",
+      "path": "res012_no017/normal-2.png",
       "bundleName": "character/member_gacha/res012_no017",
       "sha256": "ffc6daaa8674f5a8f4a7f66ae20ae3e72097f6a72f9c1cc450117c36cc1b81cf",
       "size": 481573,
@@ -2505,7 +2505,7 @@
       "height": 1021
     },
     {
-      "path": "res012_no017/normal-2.png",
+      "path": "res012_no017/normal.png",
       "bundleName": "character/member_gacha/res012_no017",
       "sha256": "68b3b785b3093416fc1bd6a74579530299b4246e4250af2b258bbed151c59402",
       "size": 601814,
@@ -2513,7 +2513,7 @@
       "height": 1171
     },
     {
-      "path": "res012_no018/normal.png",
+      "path": "res012_no018/normal-2.png",
       "bundleName": "character/member_gacha/res012_no018",
       "sha256": "6e0c6db4f183b161bc890fc00c272004e98fbef13623e1ca86f15e0863d7afdd",
       "size": 528408,
@@ -2521,7 +2521,7 @@
       "height": 988
     },
     {
-      "path": "res012_no018/normal-2.png",
+      "path": "res012_no018/normal.png",
       "bundleName": "character/member_gacha/res012_no018",
       "sha256": "c8df6897ab31c178e0ffe51b1c68989b7b8d2f393c95ec0c0b44078b2ea9fdf8",
       "size": 606962,
@@ -2529,7 +2529,7 @@
       "height": 1171
     },
     {
-      "path": "res012_no024/normal.png",
+      "path": "res012_no024/normal-2.png",
       "bundleName": "character/member_gacha/res012_no024",
       "sha256": "23d289d0a87d84b59f09988d81ad8651b9929d11e7723bf4ccdf428a408b2639",
       "size": 525632,
@@ -2537,7 +2537,7 @@
       "height": 981
     },
     {
-      "path": "res012_no024/normal-2.png",
+      "path": "res012_no024/normal.png",
       "bundleName": "character/member_gacha/res012_no024",
       "sha256": "28c59ad73a5a40a8e7421d6839c8efbf37b16201f9562f4f1b8c518090886102",
       "size": 604487,
@@ -2625,7 +2625,7 @@
       "height": 1023
     },
     {
-      "path": "res012_no048/normal.png",
+      "path": "res012_no048/normal-2.png",
       "bundleName": "character/member_gacha/res012_no048",
       "sha256": "1cc3baa6bcea0baae529ac0027e20716393f9245ac00f0679aca550bfa69cda2",
       "size": 439166,
@@ -2633,7 +2633,7 @@
       "height": 991
     },
     {
-      "path": "res012_no048/normal-2.png",
+      "path": "res012_no048/normal.png",
       "bundleName": "character/member_gacha/res012_no048",
       "sha256": "c5ef4a375e26c9532452bbfbb86ce21682c8ac81326739c1d35968c7d69f9bae",
       "size": 481818,
@@ -2641,7 +2641,7 @@
       "height": 1170
     },
     {
-      "path": "res012_no051/normal.png",
+      "path": "res012_no051/normal-2.png",
       "bundleName": "character/member_gacha/res012_no051",
       "sha256": "13e632ac5bb16388f9781dfd57d6230f06ef585238ddf05fbc186a333179b992",
       "size": 775683,
@@ -2649,7 +2649,7 @@
       "height": 1052
     },
     {
-      "path": "res012_no051/normal-2.png",
+      "path": "res012_no051/normal.png",
       "bundleName": "character/member_gacha/res012_no051",
       "sha256": "54139191b82b29ab5f45f62c67793efbc94f991ce5189a70f932f46bca278e49",
       "size": 831348,
@@ -2657,7 +2657,7 @@
       "height": 1170
     },
     {
-      "path": "res012_no052/normal.png",
+      "path": "res012_no052/normal-2.png",
       "bundleName": "character/member_gacha/res012_no052",
       "sha256": "7223e9489e2cb81d72d71d6624dd509b6524b9ac0026e628b78430ff7d72d708",
       "size": 586029,
@@ -2665,7 +2665,7 @@
       "height": 1009
     },
     {
-      "path": "res012_no052/normal-2.png",
+      "path": "res012_no052/normal.png",
       "bundleName": "character/member_gacha/res012_no052",
       "sha256": "7dbdc97b7680b2c1edb678b9de0b68920ed5b0175b14227aab0e159d7fd7caa7",
       "size": 626732,
@@ -2673,7 +2673,7 @@
       "height": 1170
     },
     {
-      "path": "res013_no002/normal.png",
+      "path": "res013_no002/normal-2.png",
       "bundleName": "character/member_gacha/res013_no002",
       "sha256": "eb1aee983c6b7915b24cc391afe21723b5440a2da108ced874979f7a687f780f",
       "size": 592995,
@@ -2681,7 +2681,7 @@
       "height": 1171
     },
     {
-      "path": "res013_no002/normal-2.png",
+      "path": "res013_no002/normal.png",
       "bundleName": "character/member_gacha/res013_no002",
       "sha256": "d00f0f5c88d22393425a9ca52c0e8abe25199417633ff6831bd36b6a0e362561",
       "size": 701545,
@@ -2721,7 +2721,7 @@
       "height": 996
     },
     {
-      "path": "res013_no017/normal.png",
+      "path": "res013_no017/normal-2.png",
       "bundleName": "character/member_gacha/res013_no017",
       "sha256": "2a5eea3a3c8e64edc640146040345c9e1b495145242776c1598aa059e364e490",
       "size": 668310,
@@ -2729,7 +2729,7 @@
       "height": 991
     },
     {
-      "path": "res013_no017/normal-2.png",
+      "path": "res013_no017/normal.png",
       "bundleName": "character/member_gacha/res013_no017",
       "sha256": "74bd1f699015086e9c268f601f2f52be19f41dc7e6949626365db05a2d43e5ed",
       "size": 765211,
@@ -2769,7 +2769,7 @@
       "height": 997
     },
     {
-      "path": "res013_no026/normal.png",
+      "path": "res013_no026/normal-2.png",
       "bundleName": "character/member_gacha/res013_no026",
       "sha256": "2deefc6975b889603226942efdff8e8d6d1ccda4fa28279410b831a55a363cf5",
       "size": 552343,
@@ -2777,7 +2777,7 @@
       "height": 1043
     },
     {
-      "path": "res013_no026/normal-2.png",
+      "path": "res013_no026/normal.png",
       "bundleName": "character/member_gacha/res013_no026",
       "sha256": "7e8f115a1cee83abf224f8617712dd185b60e6264b505ee33157f3b03fea25d8",
       "size": 636684,
@@ -2785,7 +2785,7 @@
       "height": 1170
     },
     {
-      "path": "res013_no028/normal.png",
+      "path": "res013_no028/normal-2.png",
       "bundleName": "character/member_gacha/res013_no028",
       "sha256": "31706f078e57c584e6b6c606a080b2f92c9983d355fea1810eaf1cf399a27c7f",
       "size": 812335,
@@ -2793,7 +2793,7 @@
       "height": 1013
     },
     {
-      "path": "res013_no028/normal-2.png",
+      "path": "res013_no028/normal.png",
       "bundleName": "character/member_gacha/res013_no028",
       "sha256": "23add08218d961ccfae90875f7b8a371ddc442785caab040a0ddb0a8a589afd8",
       "size": 909815,
@@ -2801,7 +2801,7 @@
       "height": 1170
     },
     {
-      "path": "res013_no031/normal.png",
+      "path": "res013_no031/normal-2.png",
       "bundleName": "character/member_gacha/res013_no031",
       "sha256": "b3081a85368e7f6981cacf2a7112092d0f39ac6e8e92c9f505766a028708aa88",
       "size": 531868,
@@ -2809,7 +2809,7 @@
       "height": 1011
     },
     {
-      "path": "res013_no031/normal-2.png",
+      "path": "res013_no031/normal.png",
       "bundleName": "character/member_gacha/res013_no031",
       "sha256": "800e2777ce443bdd6cda7f8d920b377d3cc44c9414f8a1e04f5b5c16c86014c0",
       "size": 621231,
@@ -2817,7 +2817,7 @@
       "height": 1170
     },
     {
-      "path": "res013_no039/normal.png",
+      "path": "res013_no039/normal-2.png",
       "bundleName": "character/member_gacha/res013_no039",
       "sha256": "b26c3d5439fb95d40a8c572fb6815494efea0163fb425c912611d5e2c3284e4a",
       "size": 638923,
@@ -2825,7 +2825,7 @@
       "height": 983
     },
     {
-      "path": "res013_no039/normal-2.png",
+      "path": "res013_no039/normal.png",
       "bundleName": "character/member_gacha/res013_no039",
       "sha256": "e1a4871fc55d39920eee208d65bbac0580e94b31720122021bf3201fe01b0f01",
       "size": 728441,
@@ -2865,7 +2865,7 @@
       "height": 1057
     },
     {
-      "path": "res013_no052/normal.png",
+      "path": "res013_no052/normal-2.png",
       "bundleName": "character/member_gacha/res013_no052",
       "sha256": "0ce2d8a4d513b846d94a4f9c42d9e5ca726a9e19e93bf84b14101fb91a10e307",
       "size": 696226,
@@ -2873,7 +2873,7 @@
       "height": 1170
     },
     {
-      "path": "res013_no052/normal-2.png",
+      "path": "res013_no052/normal.png",
       "bundleName": "character/member_gacha/res013_no052",
       "sha256": "75b36c0a20952a02ff065951f7ac1bdd061a651ed24ddead1409e070ed44a92a",
       "size": 726607,
@@ -2881,7 +2881,7 @@
       "height": 1170
     },
     {
-      "path": "res014_no002/normal.png",
+      "path": "res014_no002/normal-2.png",
       "bundleName": "character/member_gacha/res014_no002",
       "sha256": "f1bd3bae28953720d90af7c7039aad22f708c7b6c86d46e935917a922cbe77f8",
       "size": 570545,
@@ -2889,7 +2889,7 @@
       "height": 980
     },
     {
-      "path": "res014_no002/normal-2.png",
+      "path": "res014_no002/normal.png",
       "bundleName": "character/member_gacha/res014_no002",
       "sha256": "0e514ce62572ed54d9471216a79532a43e83e81895c64d7adefff67752472b56",
       "size": 679882,
@@ -2945,7 +2945,7 @@
       "height": 996
     },
     {
-      "path": "res014_no021/normal.png",
+      "path": "res014_no021/normal-2.png",
       "bundleName": "character/member_gacha/res014_no021",
       "sha256": "187ebbc662f98d2de714727f19a521391ba8bdc80b48d5c772782e010658382b",
       "size": 512416,
@@ -2953,7 +2953,7 @@
       "height": 990
     },
     {
-      "path": "res014_no021/normal-2.png",
+      "path": "res014_no021/normal.png",
       "bundleName": "character/member_gacha/res014_no021",
       "sha256": "14c8c6c29b5552f63b880d5f83be3ef3333c6661061e94e876ed7b86e79bc986",
       "size": 586890,
@@ -2993,7 +2993,7 @@
       "height": 983
     },
     {
-      "path": "res014_no030/normal.png",
+      "path": "res014_no030/normal-2.png",
       "bundleName": "character/member_gacha/res014_no030",
       "sha256": "414e275af51409a069507bcab43eed1bd4f4fd8d01edb7470a2ac7ab6960a295",
       "size": 561015,
@@ -3001,7 +3001,7 @@
       "height": 1031
     },
     {
-      "path": "res014_no030/normal-2.png",
+      "path": "res014_no030/normal.png",
       "bundleName": "character/member_gacha/res014_no030",
       "sha256": "ba72a83ac3b1adcb5e4099057f93e1400cad27986571aaa120ebcab9aba0bd76",
       "size": 643963,
@@ -3009,7 +3009,7 @@
       "height": 1170
     },
     {
-      "path": "res014_no033/normal.png",
+      "path": "res014_no033/normal-2.png",
       "bundleName": "character/member_gacha/res014_no033",
       "sha256": "621e98632c234c9f1272b7b76ae8a0febfa0bd78617d37bdb24258185119b614",
       "size": 453124,
@@ -3017,7 +3017,7 @@
       "height": 992
     },
     {
-      "path": "res014_no033/normal-2.png",
+      "path": "res014_no033/normal.png",
       "bundleName": "character/member_gacha/res014_no033",
       "sha256": "4b73ddb410499433ef31879d5a56a5c8b23d42b7c74b951b9e696eeab981c26f",
       "size": 528260,
@@ -3025,7 +3025,7 @@
       "height": 1170
     },
     {
-      "path": "res014_no041/normal.png",
+      "path": "res014_no041/normal-2.png",
       "bundleName": "character/member_gacha/res014_no041",
       "sha256": "7c61aa9bfd668dee6ce746944a0cc821b756c11924da947c0667fb8a373c7da3",
       "size": 512189,
@@ -3033,7 +3033,7 @@
       "height": 994
     },
     {
-      "path": "res014_no041/normal-2.png",
+      "path": "res014_no041/normal.png",
       "bundleName": "character/member_gacha/res014_no041",
       "sha256": "a1d96b07422234176cd3f72b46e0ffd99a927c1244e1d77fc6f47b03fd89aa84",
       "size": 579799,
@@ -3089,7 +3089,7 @@
       "height": 989
     },
     {
-      "path": "res015_no002/normal.png",
+      "path": "res015_no002/normal-2.png",
       "bundleName": "character/member_gacha/res015_no002",
       "sha256": "7bb7f9037f454ebc58eb1b5179a1276354d408182867927a0621c7e276f6a493",
       "size": 628878,
@@ -3097,7 +3097,7 @@
       "height": 1030
     },
     {
-      "path": "res015_no002/normal-2.png",
+      "path": "res015_no002/normal.png",
       "bundleName": "character/member_gacha/res015_no002",
       "sha256": "d32cc1a5f4144ac3849e6bf8c949ca962dc7eb701c60dee93cabf7f7b3172512",
       "size": 733377,
@@ -3105,7 +3105,7 @@
       "height": 1171
     },
     {
-      "path": "res015_no005/normal.png",
+      "path": "res015_no005/normal-2.png",
       "bundleName": "character/member_gacha/res015_no005",
       "sha256": "9e755dbe11f82e0833254bdbd51c5154f4caf700372574035bf4744751facb43",
       "size": 621330,
@@ -3113,7 +3113,7 @@
       "height": 984
     },
     {
-      "path": "res015_no005/normal-2.png",
+      "path": "res015_no005/normal.png",
       "bundleName": "character/member_gacha/res015_no005",
       "sha256": "c655a0d7de4066e2ca15f5c53c5ffd257aec54cdbff63259f9869af98f4062ad",
       "size": 712793,
@@ -3121,7 +3121,7 @@
       "height": 1171
     },
     {
-      "path": "res015_no016/normal.png",
+      "path": "res015_no016/normal-2.png",
       "bundleName": "character/member_gacha/res015_no016",
       "sha256": "9bb2d17f746b63f9d6f4b42cc9746b19e26c330e552a82969354240dfccca432",
       "size": 860870,
@@ -3129,7 +3129,7 @@
       "height": 968
     },
     {
-      "path": "res015_no016/normal-2.png",
+      "path": "res015_no016/normal.png",
       "bundleName": "character/member_gacha/res015_no016",
       "sha256": "91ab952dc7649215c71f765f519417fee879c3e2d53267a7d3adac265f5deb84",
       "size": 975796,
@@ -3185,7 +3185,7 @@
       "height": 1030
     },
     {
-      "path": "res015_no028/normal.png",
+      "path": "res015_no028/normal-2.png",
       "bundleName": "character/member_gacha/res015_no028",
       "sha256": "4508955fbe9845629c66e16977a0676dab8891958ca52a295630bdcf8ea98e39",
       "size": 568026,
@@ -3193,7 +3193,7 @@
       "height": 1069
     },
     {
-      "path": "res015_no028/normal-2.png",
+      "path": "res015_no028/normal.png",
       "bundleName": "character/member_gacha/res015_no028",
       "sha256": "d63436f744d3946122f8b640998a0046ac54e7c6f0236aa3126652cfda27c135",
       "size": 658774,
@@ -3217,7 +3217,7 @@
       "height": 991
     },
     {
-      "path": "res015_no031/normal.png",
+      "path": "res015_no031/normal-2.png",
       "bundleName": "character/member_gacha/res015_no031",
       "sha256": "ba2cb777a66062e2c4d264d07fba6fef3b8ddf3ed28f4b3ff5a2468485b48d07",
       "size": 815516,
@@ -3225,7 +3225,7 @@
       "height": 1030
     },
     {
-      "path": "res015_no031/normal-2.png",
+      "path": "res015_no031/normal.png",
       "bundleName": "character/member_gacha/res015_no031",
       "sha256": "de724570690bf17b24360a0d5bc972517f519573f29f5bedc5132a73a3f8f04d",
       "size": 912069,
@@ -3249,7 +3249,7 @@
       "height": 1084
     },
     {
-      "path": "res015_no036/normal.png",
+      "path": "res015_no036/normal-2.png",
       "bundleName": "character/member_gacha/res015_no036",
       "sha256": "dcbb1ad40e0fc209aaaf98ea4742b1ece3ff3250c277aadf35981d9ea8fbb43c",
       "size": 621179,
@@ -3257,7 +3257,7 @@
       "height": 1023
     },
     {
-      "path": "res015_no036/normal-2.png",
+      "path": "res015_no036/normal.png",
       "bundleName": "character/member_gacha/res015_no036",
       "sha256": "53255d688c139c30a07b54598d8e0efab0c018625b6da965056ffa9cde78243c",
       "size": 705514,
@@ -3265,7 +3265,7 @@
       "height": 1170
     },
     {
-      "path": "res015_no040/normal.png",
+      "path": "res015_no040/normal-2.png",
       "bundleName": "character/member_gacha/res015_no040",
       "sha256": "fb344df7e8a547259135de672c7d7c3a49c4fdfed3f7b005ee03f5f32068649d",
       "size": 506076,
@@ -3273,7 +3273,7 @@
       "height": 1016
     },
     {
-      "path": "res015_no040/normal-2.png",
+      "path": "res015_no040/normal.png",
       "bundleName": "character/member_gacha/res015_no040",
       "sha256": "169de0929d9ed12dc3d9b68634c64dd0fcbff21f09072faf663c6686f07efd2f",
       "size": 593587,
@@ -3297,7 +3297,7 @@
       "height": 1003
     },
     {
-      "path": "res016_no002/normal.png",
+      "path": "res016_no002/normal-2.png",
       "bundleName": "character/member_gacha/res016_no002",
       "sha256": "c510e2d7dff2bc3443836df9f8bade39dc2eded7d0e2a0d66a523a647b033481",
       "size": 487104,
@@ -3305,7 +3305,7 @@
       "height": 966
     },
     {
-      "path": "res016_no002/normal-2.png",
+      "path": "res016_no002/normal.png",
       "bundleName": "character/member_gacha/res016_no002",
       "sha256": "96a88b16bbae3a3a23542791c3ef456fa7418b04f0468f8b1083cbb279aab21a",
       "size": 620591,
@@ -3361,7 +3361,7 @@
       "height": 992
     },
     {
-      "path": "res016_no018/normal.png",
+      "path": "res016_no018/normal-2.png",
       "bundleName": "character/member_gacha/res016_no018",
       "sha256": "5c4601ccc7f067a9142cc4ad5c7e52b3c9db0cac255c714532020d56326cbdc4",
       "size": 588649,
@@ -3369,7 +3369,7 @@
       "height": 972
     },
     {
-      "path": "res016_no018/normal-2.png",
+      "path": "res016_no018/normal.png",
       "bundleName": "character/member_gacha/res016_no018",
       "sha256": "297c0ce7b1cf2e3a2fb2338fa55aa85ddc3ae20ac4cac87f6428356271af7992",
       "size": 1238131,
@@ -3377,7 +3377,7 @@
       "height": 1171
     },
     {
-      "path": "res016_no025/normal.png",
+      "path": "res016_no025/normal-2.png",
       "bundleName": "character/member_gacha/res016_no025",
       "sha256": "869ef6c9f4430742b1fc054c1f922498ba87d982769db5567e8d106c2070f4c4",
       "size": 499049,
@@ -3385,7 +3385,7 @@
       "height": 986
     },
     {
-      "path": "res016_no025/normal-2.png",
+      "path": "res016_no025/normal.png",
       "bundleName": "character/member_gacha/res016_no025",
       "sha256": "d493caabc61f5377123bc5fc4817286481d019ccbec83810cda5863f1096d0c4",
       "size": 587104,
@@ -3393,7 +3393,7 @@
       "height": 1171
     },
     {
-      "path": "res016_no029/normal.png",
+      "path": "res016_no029/normal-2.png",
       "bundleName": "character/member_gacha/res016_no029",
       "sha256": "443c27bdb4cdd18505ac9e054ad66713cfb820983dac30454130647b8d18cad0",
       "size": 515275,
@@ -3401,7 +3401,7 @@
       "height": 1003
     },
     {
-      "path": "res016_no029/normal-2.png",
+      "path": "res016_no029/normal.png",
       "bundleName": "character/member_gacha/res016_no029",
       "sha256": "d2f7e5168035bbac43a02ef394ece08923e7943278784d971632f4019b470cb5",
       "size": 622693,
@@ -3409,7 +3409,7 @@
       "height": 1170
     },
     {
-      "path": "res016_no031/normal.png",
+      "path": "res016_no031/normal-2.png",
       "bundleName": "character/member_gacha/res016_no031",
       "sha256": "9416cb049f53f8d1de2b38c6b00d7168fa23eec65f223abd16f8b59f1872d342",
       "size": 584318,
@@ -3417,7 +3417,7 @@
       "height": 1044
     },
     {
-      "path": "res016_no031/normal-2.png",
+      "path": "res016_no031/normal.png",
       "bundleName": "character/member_gacha/res016_no031",
       "sha256": "bcf849a42f4f7f0cbb3a4cf21a53cfc15c304e609eccdf77c6fad2db899d1455",
       "size": 662663,
@@ -3425,7 +3425,7 @@
       "height": 1170
     },
     {
-      "path": "res016_no034/normal.png",
+      "path": "res016_no034/normal-2.png",
       "bundleName": "character/member_gacha/res016_no034",
       "sha256": "3313f091308bdd8b5c0879e68dfe832c0220b84443c351bfcb98c523cc316e0b",
       "size": 483271,
@@ -3433,7 +3433,7 @@
       "height": 1056
     },
     {
-      "path": "res016_no034/normal-2.png",
+      "path": "res016_no034/normal.png",
       "bundleName": "character/member_gacha/res016_no034",
       "sha256": "48dbbc8073932630d42a9cd80e6cc16c7c7887a820c77a7d973e64fe7ac47c6b",
       "size": 553522,
@@ -3441,7 +3441,7 @@
       "height": 1170
     },
     {
-      "path": "res016_no039/normal.png",
+      "path": "res016_no039/normal-2.png",
       "bundleName": "character/member_gacha/res016_no039",
       "sha256": "3029f6fa8b8e6f4b3d881d2d5fedab47b7b29689f50d514781abd757a68213b4",
       "size": 674218,
@@ -3449,7 +3449,7 @@
       "height": 1061
     },
     {
-      "path": "res016_no039/normal-2.png",
+      "path": "res016_no039/normal.png",
       "bundleName": "character/member_gacha/res016_no039",
       "sha256": "921a23aeeb762aa671b1595a88f9cdcefb1142452f5959a7f0d66a382ec7d78f",
       "size": 745468,
@@ -3473,7 +3473,7 @@
       "height": 1031
     },
     {
-      "path": "res016_no043/normal.png",
+      "path": "res016_no043/normal-2.png",
       "bundleName": "character/member_gacha/res016_no043",
       "sha256": "03d1534b8f88921da19e5fc017cd8cb8d4af957f9ffe27830d65b1ccabcbf922",
       "size": 780712,
@@ -3481,7 +3481,7 @@
       "height": 1109
     },
     {
-      "path": "res016_no043/normal-2.png",
+      "path": "res016_no043/normal.png",
       "bundleName": "character/member_gacha/res016_no043",
       "sha256": "36f67ba4597c58b2b4e1c4729e200e0dcef844fd0f2e81e34f5cb617e805b6a6",
       "size": 857985,
@@ -3569,7 +3569,7 @@
       "height": 998
     },
     {
-      "path": "res017_no016/normal.png",
+      "path": "res017_no016/normal-2.png",
       "bundleName": "character/member_gacha/res017_no016",
       "sha256": "58281f0ef27bf736399735daeb37bd85590998209435bcfc9542e57c9b85dc31",
       "size": 1282850,
@@ -3577,7 +3577,7 @@
       "height": 987
     },
     {
-      "path": "res017_no016/normal-2.png",
+      "path": "res017_no016/normal.png",
       "bundleName": "character/member_gacha/res017_no016",
       "sha256": "ab514fafce11aa9886cbad9acfd5adb24891ec3443dc805c079e36c0e4d5db59",
       "size": 1749199,
@@ -3585,7 +3585,7 @@
       "height": 1171
     },
     {
-      "path": "res017_no018/normal.png",
+      "path": "res017_no018/normal-2.png",
       "bundleName": "character/member_gacha/res017_no018",
       "sha256": "041479f4f9edcaa2c3d083c862069d726db426adc22a02df3a94a794fe870689",
       "size": 667301,
@@ -3593,7 +3593,7 @@
       "height": 988
     },
     {
-      "path": "res017_no018/normal-2.png",
+      "path": "res017_no018/normal.png",
       "bundleName": "character/member_gacha/res017_no018",
       "sha256": "51ae37a47c5258be1e227b733506adfeb7e6408f65fc1a62e5ce824615fc89a2",
       "size": 749053,
@@ -3601,7 +3601,7 @@
       "height": 1171
     },
     {
-      "path": "res017_no021/normal.png",
+      "path": "res017_no021/normal-2.png",
       "bundleName": "character/member_gacha/res017_no021",
       "sha256": "d730924dd5cdddef8d138acfaebf200d9c05fbca34b39a8c26c50636b9dcca48",
       "size": 512183,
@@ -3609,7 +3609,7 @@
       "height": 974
     },
     {
-      "path": "res017_no021/normal-2.png",
+      "path": "res017_no021/normal.png",
       "bundleName": "character/member_gacha/res017_no021",
       "sha256": "4064f7f1a37c5ff5737b58c7dec0b98d3989fcc88fc3275effafd41ea6164f2c",
       "size": 622031,
@@ -3617,7 +3617,7 @@
       "height": 1171
     },
     {
-      "path": "res017_no024/normal.png",
+      "path": "res017_no024/normal-2.png",
       "bundleName": "character/member_gacha/res017_no024",
       "sha256": "9419845cbf8d8d45eb5614deae51175d4955fbb1f4bb3a38f0fe9a0e98e96c47",
       "size": 502129,
@@ -3625,7 +3625,7 @@
       "height": 1001
     },
     {
-      "path": "res017_no024/normal-2.png",
+      "path": "res017_no024/normal.png",
       "bundleName": "character/member_gacha/res017_no024",
       "sha256": "7d96cf8d772ef788ab7a14081cf230ea26e326a5673b2a651d40b6c10f91e4d0",
       "size": 588601,
@@ -3681,7 +3681,7 @@
       "height": 981
     },
     {
-      "path": "res017_no039/normal.png",
+      "path": "res017_no039/normal-2.png",
       "bundleName": "character/member_gacha/res017_no039",
       "sha256": "bddd56f8a380311d2fd997f6ce93fcadeaf62fc943dfc9f7de8f714c13ba8388",
       "size": 567153,
@@ -3689,7 +3689,7 @@
       "height": 1017
     },
     {
-      "path": "res017_no039/normal-2.png",
+      "path": "res017_no039/normal.png",
       "bundleName": "character/member_gacha/res017_no039",
       "sha256": "d061270e2752d54e62dc42da7758814e1b7dca5735149605a8c50361e828564e",
       "size": 637207,
@@ -3713,7 +3713,7 @@
       "height": 1010
     },
     {
-      "path": "res017_no051/normal.png",
+      "path": "res017_no051/normal-2.png",
       "bundleName": "character/member_gacha/res017_no051",
       "sha256": "6938dccc5a856455e40e2a86b3ed9a098a4f2e115d69f3dc63c5b5feaf59fba8",
       "size": 681550,
@@ -3721,7 +3721,7 @@
       "height": 1056
     },
     {
-      "path": "res017_no051/normal-2.png",
+      "path": "res017_no051/normal.png",
       "bundleName": "character/member_gacha/res017_no051",
       "sha256": "5943b2c9be7da2b9fba26e65f9453fa43528e870e42776e1b931742ffc07e5d3",
       "size": 726418,
@@ -3745,7 +3745,7 @@
       "height": 1035
     },
     {
-      "path": "res018_no002/normal.png",
+      "path": "res018_no002/normal-2.png",
       "bundleName": "character/member_gacha/res018_no002",
       "sha256": "a7c6fc941beb272d25fdcf1a594f89f0d76507243021e2e6a36e3febb872a661",
       "size": 492334,
@@ -3753,7 +3753,7 @@
       "height": 1027
     },
     {
-      "path": "res018_no002/normal-2.png",
+      "path": "res018_no002/normal.png",
       "bundleName": "character/member_gacha/res018_no002",
       "sha256": "eb5d09f6b44589b5ba79736a240e3b6148f6592ec84d9d9a21c3d0f3fe830175",
       "size": 567581,
@@ -3761,7 +3761,7 @@
       "height": 1171
     },
     {
-      "path": "res018_no009/normal.png",
+      "path": "res018_no009/normal-2.png",
       "bundleName": "character/member_gacha/res018_no009",
       "sha256": "f661027918e7bcaea6cc5979aff94179149742e20f8371a820791dafa7cfd10d",
       "size": 619521,
@@ -3769,7 +3769,7 @@
       "height": 1014
     },
     {
-      "path": "res018_no009/normal-2.png",
+      "path": "res018_no009/normal.png",
       "bundleName": "character/member_gacha/res018_no009",
       "sha256": "59d92899640025ab9e2725fca3294b88a8a5e80b49457ba8a98f95ff22373ae8",
       "size": 696519,
@@ -3841,7 +3841,7 @@
       "height": 1007
     },
     {
-      "path": "res018_no024/normal.png",
+      "path": "res018_no024/normal-2.png",
       "bundleName": "character/member_gacha/res018_no024",
       "sha256": "5bf39c658fcf7e1f69c3ed578ad424081189e53ed0b9f753f45fd2f39b337744",
       "size": 398757,
@@ -3849,7 +3849,7 @@
       "height": 1028
     },
     {
-      "path": "res018_no024/normal-2.png",
+      "path": "res018_no024/normal.png",
       "bundleName": "character/member_gacha/res018_no024",
       "sha256": "fef719b86dd6a4846eed4ad390ee6925aa5dd67b46a8252c0dd50aab7cc92b28",
       "size": 455221,
@@ -3857,7 +3857,7 @@
       "height": 1171
     },
     {
-      "path": "res018_no028/normal.png",
+      "path": "res018_no028/normal-2.png",
       "bundleName": "character/member_gacha/res018_no028",
       "sha256": "6fb660a1c2e830888d3ceeb3e7d735ea522ea0ee66f434ff0536c01d872ac99e",
       "size": 486695,
@@ -3865,7 +3865,7 @@
       "height": 1062
     },
     {
-      "path": "res018_no028/normal-2.png",
+      "path": "res018_no028/normal.png",
       "bundleName": "character/member_gacha/res018_no028",
       "sha256": "f69eeba85aa190254784a6b165160ca9e1db027a2694d311c54ac82869f94c0a",
       "size": 573742,
@@ -3905,7 +3905,7 @@
       "height": 1057
     },
     {
-      "path": "res018_no041/normal.png",
+      "path": "res018_no041/normal-2.png",
       "bundleName": "character/member_gacha/res018_no041",
       "sha256": "73fef6988a6281c67f2fc46ed221991f1b5f53a77fb46319a0a20b31c59ea673",
       "size": 394378,
@@ -3913,7 +3913,7 @@
       "height": 1045
     },
     {
-      "path": "res018_no041/normal-2.png",
+      "path": "res018_no041/normal.png",
       "bundleName": "character/member_gacha/res018_no041",
       "sha256": "fb39fe1d10acca7dcf4a506877211103d99a570660bf695c0e99717b9ce78a91",
       "size": 464879,
@@ -3921,7 +3921,7 @@
       "height": 1170
     },
     {
-      "path": "res018_no047/normal.png",
+      "path": "res018_no047/normal-2.png",
       "bundleName": "character/member_gacha/res018_no047",
       "sha256": "57e59658b6d0d1ea322d68d629c53ad56293271a6c989334ebe712476bae6541",
       "size": 411925,
@@ -3929,7 +3929,7 @@
       "height": 1023
     },
     {
-      "path": "res018_no047/normal-2.png",
+      "path": "res018_no047/normal.png",
       "bundleName": "character/member_gacha/res018_no047",
       "sha256": "173811dde67f5d1afcbb8991f2cfe6e473b23e276aa7eac2266cd675f47fb303",
       "size": 457144,
@@ -3969,7 +3969,7 @@
       "height": 1008
     },
     {
-      "path": "res019_no002/normal.png",
+      "path": "res019_no002/normal-2.png",
       "bundleName": "character/member_gacha/res019_no002",
       "sha256": "2ac01fa891271ca0ab28988c115cf5a578cc4acb638c5270d0727fa33d3efc36",
       "size": 316711,
@@ -3977,7 +3977,7 @@
       "height": 965
     },
     {
-      "path": "res019_no002/normal-2.png",
+      "path": "res019_no002/normal.png",
       "bundleName": "character/member_gacha/res019_no002",
       "sha256": "ea510cff2afe10445fcf7eff85572cab9564e082f43b1553d4c7b61048b4405b",
       "size": 378991,
@@ -3985,7 +3985,7 @@
       "height": 1171
     },
     {
-      "path": "res019_no005/normal.png",
+      "path": "res019_no005/normal-2.png",
       "bundleName": "character/member_gacha/res019_no005",
       "sha256": "32007f07c4113ae5dd152f9bb6894f8b3f421ca83ac823de790166dacac228cb",
       "size": 728587,
@@ -3993,7 +3993,7 @@
       "height": 1171
     },
     {
-      "path": "res019_no005/normal-2.png",
+      "path": "res019_no005/normal.png",
       "bundleName": "character/member_gacha/res019_no005",
       "sha256": "b619a55baf248ee83647e4553c85f12063261a4e7627c18cc4bb6a36ca1eb836",
       "size": 852844,
@@ -4001,7 +4001,7 @@
       "height": 1171
     },
     {
-      "path": "res019_no010/normal.png",
+      "path": "res019_no010/normal-2.png",
       "bundleName": "character/member_gacha/res019_no010",
       "sha256": "fb8577c4039356e9529f5533fda7f0635bc1c4ed5e725705762c75f8cb309620",
       "size": 743972,
@@ -4009,7 +4009,7 @@
       "height": 972
     },
     {
-      "path": "res019_no010/normal-2.png",
+      "path": "res019_no010/normal.png",
       "bundleName": "character/member_gacha/res019_no010",
       "sha256": "fd296f714acd6f0c729049ace5356b6313e6e7f5bc44ae9b1612f2ced53af8b0",
       "size": 829637,
@@ -4017,7 +4017,7 @@
       "height": 1171
     },
     {
-      "path": "res019_no016/normal.png",
+      "path": "res019_no016/normal-2.png",
       "bundleName": "character/member_gacha/res019_no016",
       "sha256": "0c2f4582e9faa4bcef919d1b871b23bf78b8944b26b77581049c17d5606a4621",
       "size": 911178,
@@ -4025,7 +4025,7 @@
       "height": 987
     },
     {
-      "path": "res019_no016/normal-2.png",
+      "path": "res019_no016/normal.png",
       "bundleName": "character/member_gacha/res019_no016",
       "sha256": "b7f7d4549d40b6ba9cabf3b28144c0eced606b7d8c208331c8612d9a83541895",
       "size": 1150439,
@@ -4049,7 +4049,7 @@
       "height": 988
     },
     {
-      "path": "res019_no026/normal.png",
+      "path": "res019_no026/normal-2.png",
       "bundleName": "character/member_gacha/res019_no026",
       "sha256": "e69e0b88bb19af401c91b79ad9c8b708041932b8b770b5ae63d8c2bcff912453",
       "size": 373847,
@@ -4057,7 +4057,7 @@
       "height": 972
     },
     {
-      "path": "res019_no026/normal-2.png",
+      "path": "res019_no026/normal.png",
       "bundleName": "character/member_gacha/res019_no026",
       "sha256": "67ab54ed8b5e1dd721d9a9ac2dc92be1d7a14d5087b99bd81aa3511ccd4fae55",
       "size": 438398,
@@ -4065,7 +4065,7 @@
       "height": 1171
     },
     {
-      "path": "res019_no027/normal.png",
+      "path": "res019_no027/normal-2.png",
       "bundleName": "character/member_gacha/res019_no027",
       "sha256": "d607f8519f0f301eaba82df8c89783b32dd5055ce6bab76e591aafc12bd647d7",
       "size": 459549,
@@ -4073,7 +4073,7 @@
       "height": 981
     },
     {
-      "path": "res019_no027/normal-2.png",
+      "path": "res019_no027/normal.png",
       "bundleName": "character/member_gacha/res019_no027",
       "sha256": "ee7b97bf41071810eb9449d03532af9c93588e99f0bebc88dc9c9c9b2a7e4f31",
       "size": 543223,
@@ -4113,7 +4113,7 @@
       "height": 1004
     },
     {
-      "path": "res019_no041/normal.png",
+      "path": "res019_no041/normal-2.png",
       "bundleName": "character/member_gacha/res019_no041",
       "sha256": "b498d010cc01503066871710080c5462ed698ee632428e12012b0bf3d2b372d0",
       "size": 521195,
@@ -4121,7 +4121,7 @@
       "height": 1013
     },
     {
-      "path": "res019_no041/normal-2.png",
+      "path": "res019_no041/normal.png",
       "bundleName": "character/member_gacha/res019_no041",
       "sha256": "60a90859cb7ae5958400cdf8542ac12e99f8ca3e55505de0258393607ae1b40a",
       "size": 590116,
@@ -4145,7 +4145,7 @@
       "height": 1008
     },
     {
-      "path": "res019_no045/normal.png",
+      "path": "res019_no045/normal-2.png",
       "bundleName": "character/member_gacha/res019_no045",
       "sha256": "f03e10b69f728c206d5254e58ef72c7ee6364223cf11149651a26736f81fb083",
       "size": 338504,
@@ -4153,7 +4153,7 @@
       "height": 1009
     },
     {
-      "path": "res019_no045/normal-2.png",
+      "path": "res019_no045/normal.png",
       "bundleName": "character/member_gacha/res019_no045",
       "sha256": "f70ce0961332e9b301c8d0f0910507a387196803ae80606088c5c4e63af28f4a",
       "size": 387132,
@@ -4161,7 +4161,7 @@
       "height": 1170
     },
     {
-      "path": "res019_no052/normal.png",
+      "path": "res019_no052/normal-2.png",
       "bundleName": "character/member_gacha/res019_no052",
       "sha256": "9e9a5b1fab150b9fc379f4a5427bc3139ac2b158620e70017cedd1617cd11af8",
       "size": 503691,
@@ -4169,7 +4169,7 @@
       "height": 1006
     },
     {
-      "path": "res019_no052/normal-2.png",
+      "path": "res019_no052/normal.png",
       "bundleName": "character/member_gacha/res019_no052",
       "sha256": "223d5efdf6f44196a6034daaf91b65ce188f6e37a483f7e69969b12706ddd8a4",
       "size": 550798,
@@ -4177,7 +4177,7 @@
       "height": 1170
     },
     {
-      "path": "res020_no002/normal.png",
+      "path": "res020_no002/normal-2.png",
       "bundleName": "character/member_gacha/res020_no002",
       "sha256": "fde5f484fe19f78a3865d7ec315ec0949338e88468db079fc18d285b44204786",
       "size": 517997,
@@ -4185,7 +4185,7 @@
       "height": 981
     },
     {
-      "path": "res020_no002/normal-2.png",
+      "path": "res020_no002/normal.png",
       "bundleName": "character/member_gacha/res020_no002",
       "sha256": "cddf62d94eebc5833f6728ee2fa29c74ef844cabe2d3a185b793a82e478b7dc8",
       "size": 630995,
@@ -4209,7 +4209,7 @@
       "height": 991
     },
     {
-      "path": "res020_no011/normal.png",
+      "path": "res020_no011/normal-2.png",
       "bundleName": "character/member_gacha/res020_no011",
       "sha256": "5334ef7d33f542a431a9c3e99e33d9e17fea3f88163733c5aa56c844e3c7b34a",
       "size": 906243,
@@ -4217,7 +4217,7 @@
       "height": 988
     },
     {
-      "path": "res020_no011/normal-2.png",
+      "path": "res020_no011/normal.png",
       "bundleName": "character/member_gacha/res020_no011",
       "sha256": "8d9cea2f0c845acdca72eb4036c75c3ac944600bf9e1e9141208b050cde86045",
       "size": 980822,
@@ -4225,7 +4225,7 @@
       "height": 1171
     },
     {
-      "path": "res020_no016/normal.png",
+      "path": "res020_no016/normal-2.png",
       "bundleName": "character/member_gacha/res020_no016",
       "sha256": "e1897f079330969fc608b3fea48b6392067d3f23eda941f642e20bc26c8483ce",
       "size": 540077,
@@ -4233,7 +4233,7 @@
       "height": 1008
     },
     {
-      "path": "res020_no016/normal-2.png",
+      "path": "res020_no016/normal.png",
       "bundleName": "character/member_gacha/res020_no016",
       "sha256": "75dad0bc049091ebdb7701e13d928fb27cd8e903dc4bfbf8629f3a3f7a34e4be",
       "size": 623623,
@@ -4241,7 +4241,7 @@
       "height": 1171
     },
     {
-      "path": "res020_no020/normal.png",
+      "path": "res020_no020/normal-2.png",
       "bundleName": "character/member_gacha/res020_no020",
       "sha256": "7417e326acb445cb109d7d95212899107b85445a69004f9625d30cff1432cddf",
       "size": 633309,
@@ -4249,7 +4249,7 @@
       "height": 975
     },
     {
-      "path": "res020_no020/normal-2.png",
+      "path": "res020_no020/normal.png",
       "bundleName": "character/member_gacha/res020_no020",
       "sha256": "29edebb1d844eecde864ba6dda75777fdcfb1f507579c0bb0438dff8c17e3761",
       "size": 736552,
@@ -4257,7 +4257,7 @@
       "height": 1171
     },
     {
-      "path": "res020_no025/normal.png",
+      "path": "res020_no025/normal-2.png",
       "bundleName": "character/member_gacha/res020_no025",
       "sha256": "17911e363812ccbb49eb81cc8930db97d405e732a0057571b47dea0458ecb333",
       "size": 741602,
@@ -4265,7 +4265,7 @@
       "height": 1096
     },
     {
-      "path": "res020_no025/normal-2.png",
+      "path": "res020_no025/normal.png",
       "bundleName": "character/member_gacha/res020_no025",
       "sha256": "9700487407a70f71695b65a08fd830bfcda3770dd3f9fb7b9ba0c5eeb6c3ec11",
       "size": 847827,
@@ -4273,7 +4273,7 @@
       "height": 1171
     },
     {
-      "path": "res020_no028/normal.png",
+      "path": "res020_no028/normal-2.png",
       "bundleName": "character/member_gacha/res020_no028",
       "sha256": "2e09a07d943777ea7a9cd5ea78f4626207e6b96dad0b4eb739bd19383b8f33ba",
       "size": 548873,
@@ -4281,7 +4281,7 @@
       "height": 1020
     },
     {
-      "path": "res020_no028/normal-2.png",
+      "path": "res020_no028/normal.png",
       "bundleName": "character/member_gacha/res020_no028",
       "sha256": "d4a615ad5b7c323ecdb6cbb825f6cf16a8ef94c0b96cc68be516b3a938e6d14d",
       "size": 635087,
@@ -4321,7 +4321,7 @@
       "height": 996
     },
     {
-      "path": "res020_no034/normal.png",
+      "path": "res020_no034/normal-2.png",
       "bundleName": "character/member_gacha/res020_no034",
       "sha256": "99848c904fbf12b350865fbfc3a4abe407006987f7c6b530e4d9f43087502ed7",
       "size": 441581,
@@ -4329,7 +4329,7 @@
       "height": 1003
     },
     {
-      "path": "res020_no034/normal-2.png",
+      "path": "res020_no034/normal.png",
       "bundleName": "character/member_gacha/res020_no034",
       "sha256": "00adc4ca2c0a84d89198b915cc2582be3d79dcadcf3524bb6403e8aab86f4a37",
       "size": 523034,
@@ -4337,7 +4337,7 @@
       "height": 1170
     },
     {
-      "path": "res020_no037/normal.png",
+      "path": "res020_no037/normal-2.png",
       "bundleName": "character/member_gacha/res020_no037",
       "sha256": "819741c75067961487c3d2474003710465c7c12d9772317b45daca0b77e67a24",
       "size": 639832,
@@ -4345,7 +4345,7 @@
       "height": 1087
     },
     {
-      "path": "res020_no037/normal-2.png",
+      "path": "res020_no037/normal.png",
       "bundleName": "character/member_gacha/res020_no037",
       "sha256": "9dbf776c0f074b8e1f986e4f554043291a5cebf307835a8a899447922253fbaf",
       "size": 719697,
@@ -4385,7 +4385,7 @@
       "height": 1013
     },
     {
-      "path": "res020_no048/normal.png",
+      "path": "res020_no048/normal-2.png",
       "bundleName": "character/member_gacha/res020_no048",
       "sha256": "aab09bcb9c1b31219465a18c712899602a3a1368358ff56cb10d6b224375afee",
       "size": 585030,
@@ -4393,7 +4393,7 @@
       "height": 1035
     },
     {
-      "path": "res020_no048/normal-2.png",
+      "path": "res020_no048/normal.png",
       "bundleName": "character/member_gacha/res020_no048",
       "sha256": "28ec62680f18f5e761874b140e051177edaf3abbac6423a4d30c0dfd309d996e",
       "size": 630453,
@@ -4417,7 +4417,7 @@
       "height": 1006
     },
     {
-      "path": "res020_no057/normal.png",
+      "path": "res020_no057/normal-2.png",
       "bundleName": "character/member_gacha/res020_no057",
       "sha256": "8c558e5fa1b4abebc6ce34dfe3cd597dcb37b28b86fd84cfbf98185537476fad",
       "size": 577411,
@@ -4425,7 +4425,7 @@
       "height": 1075
     },
     {
-      "path": "res020_no057/normal-2.png",
+      "path": "res020_no057/normal.png",
       "bundleName": "character/member_gacha/res020_no057",
       "sha256": "c615041cf5c73e1b2585f2d8286c942f31c3d97e09001df275e8171957361d5b",
       "size": 630624,
@@ -4449,7 +4449,7 @@
       "height": 1006
     },
     {
-      "path": "res021_no003/normal.png",
+      "path": "res021_no003/normal-2.png",
       "bundleName": "character/member_gacha/res021_no003",
       "sha256": "dbdcb78413248c55e6da1449a99bb829facb9e71e6c398da8162497fd78d873d",
       "size": 808828,
@@ -4457,7 +4457,7 @@
       "height": 1027
     },
     {
-      "path": "res021_no003/normal-2.png",
+      "path": "res021_no003/normal.png",
       "bundleName": "character/member_gacha/res021_no003",
       "sha256": "00bf2ef57e657624ea69623729dace3fdcb361b1d844197e7cec93d9204524d7",
       "size": 883953,
@@ -4497,7 +4497,7 @@
       "height": 1121
     },
     {
-      "path": "res021_no006/normal.png",
+      "path": "res021_no006/normal-2.png",
       "bundleName": "character/member_gacha/res021_no006",
       "sha256": "ce160adc44367a5f1e3bb49a67bc2c80c9b5874c34b07478d02098badd8c0b15",
       "size": 738759,
@@ -4505,7 +4505,7 @@
       "height": 973
     },
     {
-      "path": "res021_no006/normal-2.png",
+      "path": "res021_no006/normal.png",
       "bundleName": "character/member_gacha/res021_no006",
       "sha256": "e5b8dbdb7914dbeb85f492bc21e61d221d91190322d0cc308eb6cbda65736469",
       "size": 815360,
@@ -4545,7 +4545,7 @@
       "height": 980
     },
     {
-      "path": "res021_no024/normal.png",
+      "path": "res021_no024/normal-2.png",
       "bundleName": "character/member_gacha/res021_no024",
       "sha256": "73bf8a43dcc1b801dca4527a9eca20dc0c4b914f2608e44bca374f08ef375d02",
       "size": 610545,
@@ -4553,7 +4553,7 @@
       "height": 1083
     },
     {
-      "path": "res021_no024/normal-2.png",
+      "path": "res021_no024/normal.png",
       "bundleName": "character/member_gacha/res021_no024",
       "sha256": "644af73cd4508bcc6b909575acb68f963ec1e4aa6ea5abf50934b3106c38667b",
       "size": 745381,
@@ -4577,7 +4577,7 @@
       "height": 1052
     },
     {
-      "path": "res021_no027/normal.png",
+      "path": "res021_no027/normal-2.png",
       "bundleName": "character/member_gacha/res021_no027",
       "sha256": "6f5f4babd8da596b973757a86b9d9f9871fa75cb5e120b9502889da3f9283b98",
       "size": 1501149,
@@ -4585,7 +4585,7 @@
       "height": 1152
     },
     {
-      "path": "res021_no027/normal-2.png",
+      "path": "res021_no027/normal.png",
       "bundleName": "character/member_gacha/res021_no027",
       "sha256": "fe14477f8587d48ebfa9b09b3993b1369ba1383bb5922e0e8a37c545c41f2344",
       "size": 1672967,
@@ -4705,7 +4705,7 @@
       "height": 1126
     },
     {
-      "path": "res021_no043/normal.png",
+      "path": "res021_no043/normal-2.png",
       "bundleName": "character/member_gacha/res021_no043",
       "sha256": "071e3138781c6ddb5af95e89eb23aad304b6b55cfe3f9253b268db9cbfaa0e72",
       "size": 1087773,
@@ -4713,7 +4713,7 @@
       "height": 1007
     },
     {
-      "path": "res021_no043/normal-2.png",
+      "path": "res021_no043/normal.png",
       "bundleName": "character/member_gacha/res021_no043",
       "sha256": "0bae72d86ff24ca5726cbb247fe0e1ebe10fb2fe94f5e6faf2914349a11dfa0f",
       "size": 1162344,
@@ -4721,7 +4721,7 @@
       "height": 1170
     },
     {
-      "path": "res021_no044/normal.png",
+      "path": "res021_no044/normal-2.png",
       "bundleName": "character/member_gacha/res021_no044",
       "sha256": "776a464c1b7f90a7c54b99ed68d4b62f2c3d23ffc69826cc59d67adfd2f5bd7b",
       "size": 1149543,
@@ -4729,7 +4729,7 @@
       "height": 1000
     },
     {
-      "path": "res021_no044/normal-2.png",
+      "path": "res021_no044/normal.png",
       "bundleName": "character/member_gacha/res021_no044",
       "sha256": "14cda04a48729a05aee77fae42b2ee9dd47010399c08074d31a5d59024a1f808",
       "size": 1226386,
@@ -4753,7 +4753,7 @@
       "height": 1006
     },
     {
-      "path": "res021_no060/normal.png",
+      "path": "res021_no060/normal-2.png",
       "bundleName": "character/member_gacha/res021_no060",
       "sha256": "93ecf380e54d14166c09597f81a619ac14f795744dce3c58d8868ce389cf141b",
       "size": 674924,
@@ -4761,7 +4761,7 @@
       "height": 1028
     },
     {
-      "path": "res021_no060/normal-2.png",
+      "path": "res021_no060/normal.png",
       "bundleName": "character/member_gacha/res021_no060",
       "sha256": "909183bce4c64a4a1f6f374990929257d671094cdde9cbffacc34ef411e406e4",
       "size": 736290,
@@ -4769,7 +4769,7 @@
       "height": 1170
     },
     {
-      "path": "res021_no066/normal.png",
+      "path": "res021_no066/normal-2.png",
       "bundleName": "character/member_gacha/res021_no066",
       "sha256": "c6a55ef7c9a643c6010692167b4b6af423ff6526d2f7066ff5adc806ab6b8ed6",
       "size": 739274,
@@ -4777,7 +4777,7 @@
       "height": 1005
     },
     {
-      "path": "res021_no066/normal-2.png",
+      "path": "res021_no066/normal.png",
       "bundleName": "character/member_gacha/res021_no066",
       "sha256": "21e19f06d1f95428427e2fa54d0707bd6d266d2ece43f1fec81fde2e11ccc03a",
       "size": 810272,
@@ -4801,7 +4801,7 @@
       "height": 1143
     },
     {
-      "path": "res022_no010/normal.png",
+      "path": "res022_no010/normal-2.png",
       "bundleName": "character/member_gacha/res022_no010",
       "sha256": "bb24db29862a92d2d8f5f5f91c2fc798def0371bbb64b94cb47a9e5704116079",
       "size": 467419,
@@ -4809,7 +4809,7 @@
       "height": 957
     },
     {
-      "path": "res022_no010/normal-2.png",
+      "path": "res022_no010/normal.png",
       "bundleName": "character/member_gacha/res022_no010",
       "sha256": "3e5e1a5cf8aea42637ae1d07ce0080d8966fac70751b2b6e1a13d7ec77428169",
       "size": 533952,
@@ -4817,7 +4817,7 @@
       "height": 1171
     },
     {
-      "path": "res022_no012/normal.png",
+      "path": "res022_no012/normal-2.png",
       "bundleName": "character/member_gacha/res022_no012",
       "sha256": "3238d06634393ed40c76f36315f76cf56e485c2a5c51fde3a63eb505ac3ecb0d",
       "size": 535311,
@@ -4825,7 +4825,7 @@
       "height": 1070
     },
     {
-      "path": "res022_no012/normal-2.png",
+      "path": "res022_no012/normal.png",
       "bundleName": "character/member_gacha/res022_no012",
       "sha256": "ebdad36c3688263388be839eaadfad04579b5fa9bba5b61d1604f37689f37bd4",
       "size": 644222,
@@ -4833,7 +4833,7 @@
       "height": 1171
     },
     {
-      "path": "res022_no014/normal.png",
+      "path": "res022_no014/normal-2.png",
       "bundleName": "character/member_gacha/res022_no014",
       "sha256": "8da9541a1dcd37cdb7a2c83b5cac7d5e0d415cfc6b65e44e62456aa86f34819c",
       "size": 643647,
@@ -4841,7 +4841,7 @@
       "height": 1161
     },
     {
-      "path": "res022_no014/normal-2.png",
+      "path": "res022_no014/normal.png",
       "bundleName": "character/member_gacha/res022_no014",
       "sha256": "2a2e1afb22a7c8e5b4f83843de3a5884661ec61ffba6cf917da4d17146a39afb",
       "size": 1147467,
@@ -4865,7 +4865,7 @@
       "height": 1113
     },
     {
-      "path": "res022_no021/normal.png",
+      "path": "res022_no021/normal-2.png",
       "bundleName": "character/member_gacha/res022_no021",
       "sha256": "5b718857108acc0c3f1579bb1351e2cb3f77d2ca973c8043f3c8b53153e5be57",
       "size": 472069,
@@ -4873,7 +4873,7 @@
       "height": 1009
     },
     {
-      "path": "res022_no021/normal-2.png",
+      "path": "res022_no021/normal.png",
       "bundleName": "character/member_gacha/res022_no021",
       "sha256": "53c92e64457da1e50567b4a7eb59c499cf7cb4080212834bc77e3e3fb299f207",
       "size": 556287,
@@ -4881,7 +4881,7 @@
       "height": 1171
     },
     {
-      "path": "res022_no022/normal.png",
+      "path": "res022_no022/normal-2.png",
       "bundleName": "character/member_gacha/res022_no022",
       "sha256": "6824f9a7741608d9be31fc94786e6536e2d22bfbb5066b1f9915e42eb82b771f",
       "size": 625373,
@@ -4889,7 +4889,7 @@
       "height": 1015
     },
     {
-      "path": "res022_no022/normal-2.png",
+      "path": "res022_no022/normal.png",
       "bundleName": "character/member_gacha/res022_no022",
       "sha256": "24128ff9786931de86fff4ed7a4afb608eccaf4edda27faf812cdb57f324e702",
       "size": 729260,
@@ -4929,7 +4929,7 @@
       "height": 1031
     },
     {
-      "path": "res022_no031/normal.png",
+      "path": "res022_no031/normal-2.png",
       "bundleName": "character/member_gacha/res022_no031",
       "sha256": "48377f59217b4e50e85358a046ea93d6e19a72e54550a7eb00d44415f220a012",
       "size": 656478,
@@ -4937,7 +4937,7 @@
       "height": 1019
     },
     {
-      "path": "res022_no031/normal-2.png",
+      "path": "res022_no031/normal.png",
       "bundleName": "character/member_gacha/res022_no031",
       "sha256": "099d1867736726e5a6203878e7abd9299e8df1517886ab622f8f28dd932f0a5d",
       "size": 744664,
@@ -4961,7 +4961,7 @@
       "height": 990
     },
     {
-      "path": "res022_no035/normal.png",
+      "path": "res022_no035/normal-2.png",
       "bundleName": "character/member_gacha/res022_no035",
       "sha256": "469c2e544fbdb65d91c6d2c60b82516233befefb2d85f6428f06d07a72577bd9",
       "size": 541239,
@@ -4969,7 +4969,7 @@
       "height": 1113
     },
     {
-      "path": "res022_no035/normal-2.png",
+      "path": "res022_no035/normal.png",
       "bundleName": "character/member_gacha/res022_no035",
       "sha256": "a52893da4a5789f18dd7bbb1eaf1d66bfb550bba61aba1ab7fe2f5371f678203",
       "size": 622694,
@@ -4993,7 +4993,7 @@
       "height": 1035
     },
     {
-      "path": "res022_no046/normal.png",
+      "path": "res022_no046/normal-2.png",
       "bundleName": "character/member_gacha/res022_no046",
       "sha256": "ef258a49090f97c0df63ab7f63967e8ea49bb787dda566205c110cb6e648834a",
       "size": 554089,
@@ -5001,7 +5001,7 @@
       "height": 1008
     },
     {
-      "path": "res022_no046/normal-2.png",
+      "path": "res022_no046/normal.png",
       "bundleName": "character/member_gacha/res022_no046",
       "sha256": "5666d6069c731ddeebbff1af4cd0a6b276e052d8774f9938b7be2f37ca2057c2",
       "size": 643830,
@@ -5009,7 +5009,7 @@
       "height": 1170
     },
     {
-      "path": "res022_no055/normal.png",
+      "path": "res022_no055/normal-2.png",
       "bundleName": "character/member_gacha/res022_no055",
       "sha256": "e4d9850819cd12ce01dfbdffbe924620b69eb5742fd4f5ca5dde0605da7ce53d",
       "size": 421318,
@@ -5017,7 +5017,7 @@
       "height": 997
     },
     {
-      "path": "res022_no055/normal-2.png",
+      "path": "res022_no055/normal.png",
       "bundleName": "character/member_gacha/res022_no055",
       "sha256": "82cecfba5d5d7fd7973cd4084c87d4e285912bd42e53870a43c3e393a9e58e43",
       "size": 458921,
@@ -5025,7 +5025,7 @@
       "height": 1170
     },
     {
-      "path": "res023_no002/normal.png",
+      "path": "res023_no002/normal-2.png",
       "bundleName": "character/member_gacha/res023_no002",
       "sha256": "0e10c840c38cf0e521938a513a53765ac33af0ff12452f397783a84587efe170",
       "size": 504747,
@@ -5033,7 +5033,7 @@
       "height": 1035
     },
     {
-      "path": "res023_no002/normal-2.png",
+      "path": "res023_no002/normal.png",
       "bundleName": "character/member_gacha/res023_no002",
       "sha256": "7fa06a07c525f9477cc7b0e6fccf90ee0dc03b9c83677bb7b5847736cb56c71e",
       "size": 606976,
@@ -5041,7 +5041,7 @@
       "height": 1171
     },
     {
-      "path": "res023_no006/normal.png",
+      "path": "res023_no006/normal-2.png",
       "bundleName": "character/member_gacha/res023_no006",
       "sha256": "679ba2d8ca15d64bfe4c2112db29bc980996b03602d02f951510d7134004495e",
       "size": 482197,
@@ -5049,7 +5049,7 @@
       "height": 1117
     },
     {
-      "path": "res023_no006/normal-2.png",
+      "path": "res023_no006/normal.png",
       "bundleName": "character/member_gacha/res023_no006",
       "sha256": "b22a454f215c381a8aa4dd61d9abb2d14108e346f463011dcf0f3db74e0a811e",
       "size": 568913,
@@ -5121,7 +5121,7 @@
       "height": 1123
     },
     {
-      "path": "res023_no022/normal.png",
+      "path": "res023_no022/normal-2.png",
       "bundleName": "character/member_gacha/res023_no022",
       "sha256": "e64e0eda9048ac2f30ab1112a3362fa591ea6b78064286b4391c424e3e269eb6",
       "size": 472624,
@@ -5129,7 +5129,7 @@
       "height": 1102
     },
     {
-      "path": "res023_no022/normal-2.png",
+      "path": "res023_no022/normal.png",
       "bundleName": "character/member_gacha/res023_no022",
       "sha256": "ce4ea6e695c4be249baaa8088633bed39a1273305d36015c60ca8ce18b284f08",
       "size": 576810,
@@ -5153,7 +5153,7 @@
       "height": 1084
     },
     {
-      "path": "res023_no029/normal.png",
+      "path": "res023_no029/normal-2.png",
       "bundleName": "character/member_gacha/res023_no029",
       "sha256": "d2f5f4710ede29d989ba90347a09eac9e308d8a46900664d3f8dd00fe231f4cb",
       "size": 377643,
@@ -5161,7 +5161,7 @@
       "height": 1167
     },
     {
-      "path": "res023_no029/normal-2.png",
+      "path": "res023_no029/normal.png",
       "bundleName": "character/member_gacha/res023_no029",
       "sha256": "dc122addfcf861dc8e0b4bf8fe4a9589eb8abcaee9959f39ac783799dd440ce9",
       "size": 452627,
@@ -5185,7 +5185,7 @@
       "height": 1114
     },
     {
-      "path": "res023_no033/normal.png",
+      "path": "res023_no033/normal-2.png",
       "bundleName": "character/member_gacha/res023_no033",
       "sha256": "432ff4bbffd5b80b32d222cf1040b0a132f3224021d84fef3dd7cb161cbf907a",
       "size": 583331,
@@ -5193,7 +5193,7 @@
       "height": 1137
     },
     {
-      "path": "res023_no033/normal-2.png",
+      "path": "res023_no033/normal.png",
       "bundleName": "character/member_gacha/res023_no033",
       "sha256": "75b46f4bd7764b31f36bd382d56d6d9fe3af9eb491a0e0ac60284b89ab882da7",
       "size": 655954,
@@ -5233,7 +5233,7 @@
       "height": 1132
     },
     {
-      "path": "res023_no044/normal.png",
+      "path": "res023_no044/normal-2.png",
       "bundleName": "character/member_gacha/res023_no044",
       "sha256": "3990d48c00112053f0d848688da76523c41aee3c9a9de65239492f08fbe124f0",
       "size": 378903,
@@ -5241,7 +5241,7 @@
       "height": 1008
     },
     {
-      "path": "res023_no044/normal-2.png",
+      "path": "res023_no044/normal.png",
       "bundleName": "character/member_gacha/res023_no044",
       "sha256": "a7c8be932331a06457a97ffa444b1b51a6501ef88ced69ee37e8fa7e4cc2afab",
       "size": 461730,
@@ -5249,7 +5249,7 @@
       "height": 1170
     },
     {
-      "path": "res023_no046/normal.png",
+      "path": "res023_no046/normal-2.png",
       "bundleName": "character/member_gacha/res023_no046",
       "sha256": "a11a01dc469d13c0e34c7a5568510470c559151c1d07313b9a3743b7700cc9eb",
       "size": 567159,
@@ -5257,7 +5257,7 @@
       "height": 1152
     },
     {
-      "path": "res023_no046/normal-2.png",
+      "path": "res023_no046/normal.png",
       "bundleName": "character/member_gacha/res023_no046",
       "sha256": "64c0a990dd5efcb0b52b826cf39bcb364ea2a8985be61a13b7e12de040c540d2",
       "size": 652541,
@@ -5265,7 +5265,7 @@
       "height": 1170
     },
     {
-      "path": "res023_no056/normal.png",
+      "path": "res023_no056/normal-2.png",
       "bundleName": "character/member_gacha/res023_no056",
       "sha256": "c33247d27a253b9a2524a539b19830234a1c4a2ad57d5930d908a777e532ef83",
       "size": 528690,
@@ -5273,7 +5273,7 @@
       "height": 1170
     },
     {
-      "path": "res023_no056/normal-2.png",
+      "path": "res023_no056/normal.png",
       "bundleName": "character/member_gacha/res023_no056",
       "sha256": "e9a1398e5fa4f9caac233debc7ff71412d99194cf881a26c596dd4e31740e407",
       "size": 581894,
@@ -5281,7 +5281,7 @@
       "height": 1170
     },
     {
-      "path": "res023_no059/normal.png",
+      "path": "res023_no059/normal-2.png",
       "bundleName": "character/member_gacha/res023_no059",
       "sha256": "845f8f40814bb7838478038fb502b7233e74ce68352637b4a0bf1ecb9f8b519e",
       "size": 661268,
@@ -5289,7 +5289,7 @@
       "height": 1099
     },
     {
-      "path": "res023_no059/normal-2.png",
+      "path": "res023_no059/normal.png",
       "bundleName": "character/member_gacha/res023_no059",
       "sha256": "1e7f9deac7a091d697d150926e13515bd1eeedc2fd899e04e59d85c1bd6e7a01",
       "size": 714449,
@@ -5329,7 +5329,7 @@
       "height": 1007
     },
     {
-      "path": "res024_no016/normal.png",
+      "path": "res024_no016/normal-2.png",
       "bundleName": "character/member_gacha/res024_no016",
       "sha256": "e319712cae29b6425debdff4b473ba1311543cd69d7cc0481d11683d43deb46b",
       "size": 882016,
@@ -5337,7 +5337,7 @@
       "height": 979
     },
     {
-      "path": "res024_no016/normal-2.png",
+      "path": "res024_no016/normal.png",
       "bundleName": "character/member_gacha/res024_no016",
       "sha256": "961b142cf3868fab4e9268a8b1243b121c187e68599e08b52d89d2a1c252ec5f",
       "size": 1198080,
@@ -5361,7 +5361,7 @@
       "height": 1022
     },
     {
-      "path": "res024_no021/normal.png",
+      "path": "res024_no021/normal-2.png",
       "bundleName": "character/member_gacha/res024_no021",
       "sha256": "18d3aa9508405fb97d7b6129be90e8e93faf167285a3e7ab01ea88902f18f4f2",
       "size": 642025,
@@ -5369,7 +5369,7 @@
       "height": 983
     },
     {
-      "path": "res024_no021/normal-2.png",
+      "path": "res024_no021/normal.png",
       "bundleName": "character/member_gacha/res024_no021",
       "sha256": "2acc89e7499750fca5e24d6f1b698889a9177d50eda12758e3164f4c9e1acc49",
       "size": 713073,
@@ -5425,7 +5425,7 @@
       "height": 991
     },
     {
-      "path": "res024_no029/normal.png",
+      "path": "res024_no029/normal-2.png",
       "bundleName": "character/member_gacha/res024_no029",
       "sha256": "fb2b3c9eadda03c0f2c397f4e85c1cd4e4a43c0be107093e7a8934db2771b497",
       "size": 587107,
@@ -5433,7 +5433,7 @@
       "height": 992
     },
     {
-      "path": "res024_no029/normal-2.png",
+      "path": "res024_no029/normal.png",
       "bundleName": "character/member_gacha/res024_no029",
       "sha256": "7cd53880172e838e4c4568ffe3636156a85e696645e74c79830ce8600fd45693",
       "size": 657370,
@@ -5457,7 +5457,7 @@
       "height": 1012
     },
     {
-      "path": "res024_no032/normal.png",
+      "path": "res024_no032/normal-2.png",
       "bundleName": "character/member_gacha/res024_no032",
       "sha256": "81644c430b7e3eeb6ae68ae7a96370387e2cde489dc831523c4c90b85628c856",
       "size": 703266,
@@ -5465,7 +5465,7 @@
       "height": 1000
     },
     {
-      "path": "res024_no032/normal-2.png",
+      "path": "res024_no032/normal.png",
       "bundleName": "character/member_gacha/res024_no032",
       "sha256": "5525ca41f4f99455b8d45be689f0ddd9dd15d8d1967045b5626bcbf2cc11ca7c",
       "size": 780124,
@@ -5473,7 +5473,7 @@
       "height": 1170
     },
     {
-      "path": "res024_no035/normal.png",
+      "path": "res024_no035/normal-2.png",
       "bundleName": "character/member_gacha/res024_no035",
       "sha256": "e85029c6cda1e56890ecca3c6e9fe7f03a06f0dc7572aba6fadac4851b3d2d6c",
       "size": 518649,
@@ -5481,7 +5481,7 @@
       "height": 1000
     },
     {
-      "path": "res024_no035/normal-2.png",
+      "path": "res024_no035/normal.png",
       "bundleName": "character/member_gacha/res024_no035",
       "sha256": "3f9e4ec88605c8e637cf8cb2c2e838f870878685152dc46fe935dfc68c5b9e6f",
       "size": 579377,
@@ -5489,7 +5489,7 @@
       "height": 1170
     },
     {
-      "path": "res024_no039/normal.png",
+      "path": "res024_no039/normal-2.png",
       "bundleName": "character/member_gacha/res024_no039",
       "sha256": "954b67d6337a64548878ba2f49c496bffc37e9504c29c96b1fc1072aaa2a19de",
       "size": 643771,
@@ -5497,7 +5497,7 @@
       "height": 996
     },
     {
-      "path": "res024_no039/normal-2.png",
+      "path": "res024_no039/normal.png",
       "bundleName": "character/member_gacha/res024_no039",
       "sha256": "7566a23e1e32a21bfeff0299369bc7ded32a7e9a98244df270c74e3f5c7c3430",
       "size": 713232,
@@ -5521,7 +5521,7 @@
       "height": 1014
     },
     {
-      "path": "res025_no002/normal.png",
+      "path": "res025_no002/normal-2.png",
       "bundleName": "character/member_gacha/res025_no002",
       "sha256": "73d70f2b07c3eac3e5e0f23e887985ed8d7ab4a65ea8a1be620bc19ccdad9bf2",
       "size": 587974,
@@ -5529,7 +5529,7 @@
       "height": 974
     },
     {
-      "path": "res025_no002/normal-2.png",
+      "path": "res025_no002/normal.png",
       "bundleName": "character/member_gacha/res025_no002",
       "sha256": "aa253f5282a4106f09b3653304e844a41f8fc32efac5317b108b4c43a70d817a",
       "size": 660853,
@@ -5553,7 +5553,7 @@
       "height": 988
     },
     {
-      "path": "res025_no009/normal.png",
+      "path": "res025_no009/normal-2.png",
       "bundleName": "character/member_gacha/res025_no009",
       "sha256": "7953fa35dc16142bddb36b451a6406dbe68d66bc3793cd508e07958f4c27eccf",
       "size": 569785,
@@ -5561,7 +5561,7 @@
       "height": 1013
     },
     {
-      "path": "res025_no009/normal-2.png",
+      "path": "res025_no009/normal.png",
       "bundleName": "character/member_gacha/res025_no009",
       "sha256": "643d9adf787de80c2a4ffa17bf25130f562613dc4bca3a73f8612f297bbb1f00",
       "size": 620677,
@@ -5601,7 +5601,7 @@
       "height": 1020
     },
     {
-      "path": "res025_no023/normal.png",
+      "path": "res025_no023/normal-2.png",
       "bundleName": "character/member_gacha/res025_no023",
       "sha256": "56190249b5713773dc5522aa237d4cd7827c398b2eae35d6cbeb1f922062f1f0",
       "size": 485863,
@@ -5609,7 +5609,7 @@
       "height": 978
     },
     {
-      "path": "res025_no023/normal-2.png",
+      "path": "res025_no023/normal.png",
       "bundleName": "character/member_gacha/res025_no023",
       "sha256": "52dd86ca8cd5e47a476b71078558c72df4278f43061601a19b922af9310eb0f4",
       "size": 593481,
@@ -5649,7 +5649,7 @@
       "height": 993
     },
     {
-      "path": "res025_no029/normal.png",
+      "path": "res025_no029/normal-2.png",
       "bundleName": "character/member_gacha/res025_no029",
       "sha256": "911c4b76060823ef50b4607d0964087b43036ec31da8d7e449cdcbc1a3b0f0b9",
       "size": 513126,
@@ -5657,7 +5657,7 @@
       "height": 1003
     },
     {
-      "path": "res025_no029/normal-2.png",
+      "path": "res025_no029/normal.png",
       "bundleName": "character/member_gacha/res025_no029",
       "sha256": "dc37331afbef70d0588d1455c88fe392af45e58372702f8755cd4333783956cf",
       "size": 588617,
@@ -5681,7 +5681,7 @@
       "height": 969
     },
     {
-      "path": "res025_no033/normal.png",
+      "path": "res025_no033/normal-2.png",
       "bundleName": "character/member_gacha/res025_no033",
       "sha256": "ba0206a6a37a6e78d032da77c91a8662fe18ecc628105ca6806cc8768a0489e8",
       "size": 712009,
@@ -5689,7 +5689,7 @@
       "height": 1024
     },
     {
-      "path": "res025_no033/normal-2.png",
+      "path": "res025_no033/normal.png",
       "bundleName": "character/member_gacha/res025_no033",
       "sha256": "84ad0d16cb64b5558b6e00ab25950577386f19e24fc034340e60893f8da3ffba",
       "size": 800536,
@@ -5697,7 +5697,7 @@
       "height": 1170
     },
     {
-      "path": "res025_no035/normal.png",
+      "path": "res025_no035/normal-2.png",
       "bundleName": "character/member_gacha/res025_no035",
       "sha256": "0096a1eaa5fbafcf3f9ea3a5d9571a8e8ab785de79aa9baa9b51ec7edb64c26b",
       "size": 441193,
@@ -5705,7 +5705,7 @@
       "height": 994
     },
     {
-      "path": "res025_no035/normal-2.png",
+      "path": "res025_no035/normal.png",
       "bundleName": "character/member_gacha/res025_no035",
       "sha256": "6436f8cebbd29e2c61b7298aa9248dd8dd7cd55e59453633b34c7b8c11aad4bb",
       "size": 514402,
@@ -5713,7 +5713,7 @@
       "height": 1170
     },
     {
-      "path": "res025_no043/normal.png",
+      "path": "res025_no043/normal-2.png",
       "bundleName": "character/member_gacha/res025_no043",
       "sha256": "5e08864b31d746c6947470a7f5db8293cf01332447701026f4b30b8e7457a631",
       "size": 467697,
@@ -5721,7 +5721,7 @@
       "height": 1010
     },
     {
-      "path": "res025_no043/normal-2.png",
+      "path": "res025_no043/normal.png",
       "bundleName": "character/member_gacha/res025_no043",
       "sha256": "55278b2e9e155411b04d845bf3260cf55b1c86a9f8fd20c10113d13d162033a0",
       "size": 547204,
@@ -5761,7 +5761,7 @@
       "height": 1170
     },
     {
-      "path": "res025_no049/normal.png",
+      "path": "res025_no049/normal-2.png",
       "bundleName": "character/member_gacha/res025_no049",
       "sha256": "62405c760a235517f25b521dd3ebc4ee5c1ddd31c25b01d4b0d1eb014a174d63",
       "size": 527315,
@@ -5769,7 +5769,7 @@
       "height": 1009
     },
     {
-      "path": "res025_no049/normal-2.png",
+      "path": "res025_no049/normal.png",
       "bundleName": "character/member_gacha/res025_no049",
       "sha256": "81ccb7bd6c7b8986b2e58271fc9ad9b767203f894d0ae856c235495208439a76",
       "size": 561271,
@@ -5841,7 +5841,7 @@
       "height": 981
     },
     {
-      "path": "res026_no020/normal.png",
+      "path": "res026_no020/normal-2.png",
       "bundleName": "character/member_gacha/res026_no020",
       "sha256": "246e43b4a2bc0dab4319e26c7299f5d42b02f940c749ea67ee90114ac5afec12",
       "size": 427140,
@@ -5849,7 +5849,7 @@
       "height": 1001
     },
     {
-      "path": "res026_no020/normal-2.png",
+      "path": "res026_no020/normal.png",
       "bundleName": "character/member_gacha/res026_no020",
       "sha256": "47a9469f3202c91124437d537a1e3e98f1ea7d6dab3ea640929394a659df1ba5",
       "size": 507068,
@@ -5857,7 +5857,7 @@
       "height": 1171
     },
     {
-      "path": "res026_no021/normal.png",
+      "path": "res026_no021/normal-2.png",
       "bundleName": "character/member_gacha/res026_no021",
       "sha256": "1db9823b3344ad4eae9dc83a0f63c179dc7519ae0daba4d3e589e3eeaf7fb16d",
       "size": 379539,
@@ -5865,7 +5865,7 @@
       "height": 993
     },
     {
-      "path": "res026_no021/normal-2.png",
+      "path": "res026_no021/normal.png",
       "bundleName": "character/member_gacha/res026_no021",
       "sha256": "0e6a6c7aec16bf4b77e906051a6fff1ad586326f7f3be244f37c011fba25410c",
       "size": 433885,
@@ -5921,7 +5921,7 @@
       "height": 1012
     },
     {
-      "path": "res026_no031/normal.png",
+      "path": "res026_no031/normal-2.png",
       "bundleName": "character/member_gacha/res026_no031",
       "sha256": "f173b6a93d626ba3e061a77b75e309ef9ff9fca2479245d0e8c77c01cf0a70cb",
       "size": 627537,
@@ -5929,7 +5929,7 @@
       "height": 1170
     },
     {
-      "path": "res026_no031/normal-2.png",
+      "path": "res026_no031/normal.png",
       "bundleName": "character/member_gacha/res026_no031",
       "sha256": "234b1ab5a11ca6949101e1e847f5cc52038ae4edbf70ac5b26b83a0f9f62bd39",
       "size": 714783,
@@ -5953,7 +5953,7 @@
       "height": 1001
     },
     {
-      "path": "res026_no037/normal.png",
+      "path": "res026_no037/normal-2.png",
       "bundleName": "character/member_gacha/res026_no037",
       "sha256": "862352924c44c808e54f21482bcc2d4cfbf150a0eb7698b99a5ddfc45f6eda02",
       "size": 585745,
@@ -5961,7 +5961,7 @@
       "height": 1037
     },
     {
-      "path": "res026_no037/normal-2.png",
+      "path": "res026_no037/normal.png",
       "bundleName": "character/member_gacha/res026_no037",
       "sha256": "b7ad3d101898c4d8dae6987e8d57698fb5af6a8901ad6a0872caa2376a6616bb",
       "size": 659468,
@@ -6033,7 +6033,7 @@
       "height": 1042
     },
     {
-      "path": "res026_no056/normal.png",
+      "path": "res026_no056/normal-2.png",
       "bundleName": "character/member_gacha/res026_no056",
       "sha256": "9b52597dce5b968c3d162542b7d55558fc0a036a173d888de5ba87d3a220ae91",
       "size": 524010,
@@ -6041,7 +6041,7 @@
       "height": 1041
     },
     {
-      "path": "res026_no056/normal-2.png",
+      "path": "res026_no056/normal.png",
       "bundleName": "character/member_gacha/res026_no056",
       "sha256": "36c890d1dbbb64fd4a511a32c1cdde7082236d67712e995d8f1cae108723dd98",
       "size": 571250,
